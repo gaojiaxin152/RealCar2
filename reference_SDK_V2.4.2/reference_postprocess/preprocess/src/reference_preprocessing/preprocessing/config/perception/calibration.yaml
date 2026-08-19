@@ -1,0 +1,47 @@
+# lidar:
+#   - parent_frame_id: /base_link
+#     frame_id: /middle_lidar
+#     device_type: RS128
+#     x: 0
+#     y: 0
+#     z: 0
+#     roll: 0
+#     pitch: 0
+#     yaw: 0
+#   - parent_frame_id: /base_link
+#     frame_id: /left_lidar
+#     device_type: RSBP
+#     x: 0
+#     y: 0
+#     z: 0
+#     roll: 0
+#     pitch: 0
+#     yaw: 0
+#   - parent_frame_id: /base_link
+#     frame_id: /right_lidar
+#     device_type: RSBP
+#     x: 0
+#     y: 0
+#     z: 0
+#     roll: 0
+#     pitch: 0
+#     yaw: 0
+
+base:
+  frame_id: /base_link 
+
+camera:
+  parent_frame_id: /base_link
+  x: 0
+  y: 0
+  z: 0
+  roll: 0
+  pitch: 0
+  yaw: 0
+#   multi_image:
+#     - frame_id: /front
+#     - frame_id: /back
+#     - frame_id: /left
+#     - frame_id: /right
+ 
+

@@ -1,0 +1,16 @@
+##========================tracking config===========================
+tracking_config:
+  enable_tracking: true
+  enable_track_optimize: false # can be set true when global pose is obtained, in order to promote the box direciton
+  enable_adaptive_filter_gain: false
+  enable_check_filter_state: false
+  enable_weighted_direction_filter: false # !!!
+  enable_direction_cue_to_filter: false # !!! be care, should with global pose estimation or static
+  enable_adaptive_measure_noise_estimate: false # !!!
+  enable_history_improve_filter: true
+  enable_check_static_obj: false
+  predict_time: 0.5
+  history_num: 10
+  eva_seq_size: 10
+  basic_velocity_noise: 0.4
+  match_distance_max: 5

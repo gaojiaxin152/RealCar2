@@ -1,0 +1,11 @@
+generate_object_instance: true
+
+# ==================== strategy config ==================== #
+strategy: KeplerSeq
+KeplerSeq:
+  # 非时序模型
+  model: KeplerSeq_pillar_lidar_16558_35e_single.encrypt
+  # 时序模型
+  # model: KeplerSeq_pillar_lidar_16558_35e.encrypt
+  # model: KeplerSeq_pillar_lidar_16558_35e_single.encrypt
+  # engine: KeplerSeq_pillar_lidar_16558_35e.3060.engine

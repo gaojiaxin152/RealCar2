@@ -1,0 +1,93 @@
+COMMON: 
+#   total_path: /home/data/mapping_data/demo/03/ #save total data path
+#   mapping_path: 20200610/              #save mapping data folder
+#   # bag_name: map_route4_2019-05-22-15-53-00229248 poi
+  main_laser_name: ".pcd"
+#   display_laser_name: right.pcd
+  laser_folder: local_pcdbin                # ---reference
+  laser_name: .pcd                    # ---reference
+
+
+DATA_CONFIG:
+  lidar_topic_pre: /left/                   #lidar topic pre names
+  imu_topic: /imu/data                      #imu topic name 消息格式：sensor_msgs/Imu
+  speed_topic: /speed                       #speed topic name 消息格式：nav_msgs/Odometry
+  rtk_odom_topic: /navsat/fix/odom          #rtk odom topic name 消息格式：nav_msgs/Odometry (RTK内部获取的里程计)
+  gps_topic: /navsat/fix                    #gps topic name 消息格式：sensor_msgs/NavSatFix 
+  lidar_cloud: false                        #数据包中存储了cloud,值为true；否则,值为false
+  lidar_difop: true                         #rosbag parser时如果数据包中存储了difop，值为true，否则为false
+  imu_unit_type: 0                          #imu 角速度单位为 弧度；值为0,单位为角度,则值为1
+  imu_z_up: 1                               #imu z轴与lidar的z轴同向；值为1,朝向相反,则值为-1 
+  speed_unit_type: 0                        #车速的单位：如果是m/s,值为0,如果是km/h,值为1
+  use_imu_only: 0                           #值为1，只使用IMU数据（此时要求为低速运动模型）;值为0，使用IMU+车速
+  use_rtk_odom: 1                           #值为1，使用rtk输出的里程计；值为0，使用单独的IMU和局部车速（车轮速度）
+
+
+IMAGE_CONFIG:
+  save_sync_image_num: 0                    #值为0，不存储图像数据；值为n(n<6),存储n组与lidar同步的图像数据
+  image_name: .jpeg
+  image_topic_0: /camera_front/image_color/compressed                  #image topic 0 name 消息格式：sensor_msgs::CompressedImage
+  image_topic_1: /camera_back/image_color/compressed                   #image topic 1 name 消息格式：sensor_msgs::CompressedImage
+  image_topic_2: /camera_left/image_color/compressed                   #image topic 2 name 消息格式：sensor_msgs::CompressedImage
+  image_topic_3: /camera_right/image_color/compressed                  #image topic 3 name 消息格式：sensor_msgs::CompressedImage
+  image_topic_4: /camera_front/image_color/compressed                  #image topic 4 name 消息格式：sensor_msgs::CompressedImage
+  image_topic_5: /camera_front/image_color/compressed                  #image topic 5 name 消息格式：sensor_msgs::CompressedImage
+
+LIDAR_CALI_POSE:                           #单帧lidar标定信息，根据标定姿态对原始局部点云做旋转后在存储，若注释掉，则直接存储原始点云
+  angle_is_rad: -1                          #值为1，输入标定姿态的角度单位为弧度制；值为0，输入标定姿态的角度单位为角度制; 值为-1，则不进行点云标定转换，默认值为-1
+  roll_left: 0.0
+  pitch_left: 0.0
+  yaw_left: 1.57
+  x_left: 0
+  y_left: 0
+  z_left: 0
+  roll_right: 0.0
+  pitch_right: 0.0
+  yaw_right: -1.57
+  x_right: 0
+  y_right: -0.4
+  z_right: 0
+
+MAPPING_MODE:
+  gpu_is_on: false                          #使用gpu,值为true；不使用gpu,值为false，默认为false(程序会自动检测 系统是否已安装显卡)
+  omp_is_on: true                          #使用omp,值为true；不使用omp,值为false，默认为false(omp版本速度更快，精度有所下降)
+  odometry_is_on: false                     #使用辅助里程计,值为true；不使用,值为false，默认为false(程序会自动检 是否存在odometrt_pose.txt)
+  lidar_loop_is_on: false                    #使用lidar检测潜在闭环,值为true；不使用,值为false，默认为true(程序会自动检 lidar_loop.txt)
+  visual_is_on: false                       #有辅助视觉信息,值为true；无视觉信息,值为false，默认为false(程序会自动检测 是否存在visual_loop.txt)
+  ground_is_on: true
+  save_correction_local_laser: false        #是否存储经运动补偿或滤波的局部点云，默认为true,存储；设置为false则不存储（覆盖local_laser中的原始点云）
+  imu_speed_is_on: true                     #imu和speed 频率均高于20hz，设置为true,否则设置为false，默认为false
+  fusion_lidar: false                       #lidar为(两个或以上lidar的)融合点云，设置为true;如果是单个LIDAR(RS16,RS32,MEMS)则设置为false ，默认为false
+  gps_type: 2                                #gps 质量类型:默认为0，不使用gps;设置为1时，gps非高精度，与IMU不是同步的；设置为2时，为RTK，且与IMU同步，精度较高
+  vel_bias: 0.01                            #速度的阈值，单位：米/秒,小于这个值认为静止，默认为0； 
+  yaw_bias: 0.005                           #yaw的阈值，单位：弧度,小于这个值认为静止，默认为0； 
+  min_submap: 20                            #子地图使用点云的最小帧数
+  max_submap: 60                            #子地图使用点云的最大帧数
+  octree_filter_param: 0.5                  #子地图滤波参数 --
+  keyframe_dis_thresh: 0.5                    #子地图关键帧距离阈值 
+  keyframe_yaw_angle_rad: 2.0               #启动子地图最大帧数yaw角度阈值
+  keyframe_roll_pitch_angle_rad: 0.5        #启动子地图最大帧数pitch角度阈值
+  thread_num: 1                             #程序启动的最大线程数，当建图帧数较少时，可能不会启动设定的最大线程数 ---reference
+
+MAPPING_CONFIG:
+  lidar_height: 0                          #lidar 安装高度,mapping的姿态高度会以lidar安装高度为起点
+  # start_frame: 4000                        #可人为设定建图的起始帧和结束帧（若注销这两行的参数，则默认用第一步获取的全部lidar数据进行建图）
+  # end_frame: 7000
+  rtk_center_in_lidar_coordinate_x: 0    #预先标定的数值,请设置use_rtk_odom为true （全部注释，则程序启用无标定信息版本点gps约束）
+  rtk_center_in_lidar_coordinate_y: 0    #参数由sensors.yaml 决定
+
+MAP_GENERATE:
+  start_frame: 0                            #待生成地图起始帧号
+  end_frame: 100000                         #待生成地图终止帧号 
+  load_pose_type: 0                         #设置为0 : 使用后端优化全局姿态(mapping)生成地图； 设置为1 ： 使用二次全局优化后全局姿态((optimization))；默认为0
+  version : 1                               #设置为0,生成v0.0.1版本定位地图;设置为1,生成对应v0.0.2版本定位地图，设置为2，生成v0.1.0版本定位地图
+  keyframe_dis_th: 0.1                      #设置为0,则用全部数据生成地图;设置为任意正数，则用该值作为关键帧的距离阈值，只生成由关键帧组成的地图 
+  clean_map: false                          #是否生成去障碍物地图（无参数输入是默认为 false)；设置为true时，必须已经有去除障碍物的局部点云存储在 static_local_laser路径下
+  lane_map: false                           #生成地图过程中，是否生成车道线数据，默认为false时不生成
+  rtk_map: true                             #建图过程中使用了RTK约束(gps_type设置为2)，则设置为true;否则设置为false
+  save_single_global_cloud: false           #设置为true，则存储转换到全局的单帧点云数据，默认为true；设置为false，则不存储
+  laser_downsample_param: 0.05              #单帧点云降采样的参数，设置为0，则不滤波；设置为小于1的数值，则按该比例降采样，默认值为0.1
+  laser_range_filter_radius: 3              #对单帧点云设定半径内的点去除（去除一些固定遮挡障碍物),默认为0时，不做过滤；数值>0，则以该参数进行半径范围内点云去除滤波
+  map_statistical_filter_param: 0           #对整幅地图做统计滤波去除散点的参数，默认为0，此时不滤波；数值>0，则以该参数进行统计滤波
+  plane_map_type: -1                        #生成压缩到地面高度的地图;默认值为-1，是生成正常3D地图，设为>-1的值，则生成压缩地图
+  localization_map_type: -1                 #生成定位所需特征地图类型，设置为0，不生成；设置为1，生成CPU版本定位所需rsmap；设置为2,生成GPU版本定位所需gridmap。设置为-1，发布点云适用于reference

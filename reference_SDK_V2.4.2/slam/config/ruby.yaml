@@ -1,0 +1,152 @@
+parser:
+  mode: DumpAtOnce # DumpByFrame, DumpAtOnce
+  min_time: 0 # 1678781688.475140  # 1678781687.975153 # 1678781650.275108 # double, sec, start parsing data newer than this stamp
+  max_time: 0 # 1682648210.475063 double, sec, stop data parser after this timestamp
+  imu_rate: 100 # hz
+  odom_rate: 100 # hz
+  gnss_rate: 100 # hz
+  lidar_rate: 10 # hz
+  parser_rate_ratio: 1 # ratio of parser publish rate to actual sensor rate
+  pub_ros_cloud: false
+
+#common:
+#  lid_topic: lidar_tm_ruby_plus
+#  imu_topic: /ins/rs/imu
+#  odom_topic: /ins/rs/odom
+
+common:
+  lid_topic: middle  #指定为folder名字
+  imu_topic: /rs/imu
+  odom_topic: /rs/odom  #not use
+
+preprocess:
+  scan_line: 128
+  blind: 2.5
+  time_scale: 1000             # 兼容不同数据集的时间单位，仅对Velodyne LiDAR(lidar_type=2)生效
+  point_filter_num: 2
+
+front_end:
+  use_can: false
+  downsamp_filter_num: 4
+  max_iteration: 100
+  filter_size_surf: 0.3
+  filter_size_map: 0.3
+  cube_side_length: 500
+  ivox_grid_resolution: 0.3        # default=0.2
+  ivox_nearby_type: 18             # 6, 18, 26
+  esti_plane_threshold: 0.1        # default=0.1
+  valid_lidar_threshold: 6500      # >=6000 小于该数值时启动lidar有效性检查 越高表示越严格
+
+  acc_cov: 0.5  #0.5
+  gyr_cov: 0.0001
+  b_acc_cov: 0.0000001
+  b_gyr_cov: 0.000000001
+  can_cov: 0.005
+  lidar_cov: 0.000001
+  can_ratio: 1.012
+  eigenThre: 1000
+  # acc_cov: 0.00001
+  # gyr_cov: 0.00001
+  # b_acc_cov: 0.01
+  # b_gyr_cov: 0.01
+
+  det_range: 200.0
+  extrinsic_est_en: false      # true: enable the online estimation of IMU-LiDAR extrinsic
+  extrinsic_T: [ 0, 0, 0 ]
+  extrinsic_R: [ 1, 0, 0,
+                 0, 1, 0,
+                 0, 0, 1 ]
+
+  # publish
+  map_publish_en: true
+  path_publish_en: true
+  scan_publish_en: true # false: close all the point cloud output
+  dense_publish_en: false      # false: low down the points number in a global-frame point clouds scan.
+  scan_effect_pub_en: true # true: publish the pointscloud of effect point
+  scan_bodyframe_pub_en: false # true: output the point cloud scans in IMU-body-frame
+
+# TODO: remove unrequired parameters
+back_end:
+  debug_log_en: false
+  # Map serve
+  frame:
+    map_frame: camera_init
+  map_server:
+    cache_path: /home/sti
+    # cache_corner_path: /mnt/road/data/slam_tmp_corner
+    # cache_surface_path: /mnt/road/data/slam_tmp_surface
+    buffer_size: 100
+
+  refine_pose:
+    enable: true
+    key_frame_interval: 5 # m
+    bumpy_avel_thresh: 0.2
+    submap_range: 10 # submap consist of N frames
+    submap_filter_leaf: 0.3
+    cur_scan_filter_leaf: 0.3
+    match_dist: 1
+    refine_fitness_thresh: 1
+    refine_pose_diff:
+      trans: 0.01 # m
+      rot: 0.5 # deg
+
+  cpu:
+    # CPU Params
+    num_cores: 10 # number of cores for mapping optimization
+
+  # threshold for adding key frames
+  key_frame:
+    surround_keyframe_dist_thresh: 3 # meters, regulate keyframe adding threshold
+    surround_keyframe_angle_thresh: 0.1 # radians, regulate keyframe adding threshold
+
+  # Loop closure
+  loop_closure:
+    loop_enable: true
+    loop_frequency: 1 # Hz, regulate loop closure constraint add frequency
+    hist_keyframe_search_radius: 10.0 # meters, key frame that is within n meters from current pose will be considerd for loop closure
+    hist_keyframe_search_timediff: 20.0 # seconds, key frame that is n seconds older will be considered for loop closure
+    hist_keyframe_search_num: 6 # number of hostory key frames will be fused into a submap for loop closure
+    hist_keyframe_fitness_thresh: 0.1 # ndt threshold, the smaller the better alignment
+    fgicp_hist_keyframe_fitness_thresh: 0.1 # fgicp threshold, the smaller the better alignment
+    hist_keyframe_z_diff_threshesh: 3
+    downsample_leaf_size: 0.3
+    add_loop_distance: 20.0
+    loop_factor_cov_ratio: 1.0
+
+  # RTK Settings
+  rtk:
+    # Extrinsics (lidar pose in RTK frame)
+    enable: true
+    # calib: [-0.50,0.05,0.10] # x,y,z(m)  rtk--->lidar 的位移  T^lidar_rtk  ---> 由标定文件给出
+    fix_topic: /rs/gps
+    odom_topic: /rs/odom
+    valid_rtk_status:
+      qinji: [75, 69, 85, 91]
+      beiyun: [3, 7]
+    unstable_rtk_status:
+      qinji: [8, 9]
+      beiyun: []
+
+    rtk_xy_cov: [1.0,1.0,1.0,1.0] # rtk_xy_cov[i] is the xy position covariance of valid_rtk_status[i]
+    rtk_z_cov: [1.0,1.0,1.0,1.0] # rtk_z_cov[i] is the z position covariance of valid_rtk_status[i]
+
+    rtk_visualize: true
+    rtk_fusion_time_interval: 0.0  # sec
+    rtk_init_deny_range: 5 #
+    use_altitude: true
+    default_z_cov: 0.1 # z_noise when fusing without altitude
+    use_xy: true
+    default_xy_cov: 0.1 # xy_noise when fusing without rtk xy 
+    rtk_min_dist_interval: 10 # meters, min distance between adjacent rtk constraints
+    rtk_lidar_max_time_diff: 0.02 # maximum lidar and rtk msg time difference (sec)
+    valid_rtk_path_thresh: 10
+    valid_rtk_path_cnt: 1
+    valid_rtk_vel: 0.1 # m/s, rtk constraint is invalid when vel is lower than this value
+  
+  map_visualization:
+    enable: false
+    topic: /back_end/global_map
+    update_interval: 5 # sec
+    search_radius: 100 # meters
+    map_leaf_size: 0.5 # ratio
+     

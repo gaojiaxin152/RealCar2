@@ -1,0 +1,30 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS
+.DS_Store
+
+# Archives (very large)
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Model weights / checkpoints
+*.pth
+*.onnx
+*.weights
+*.engine
+*.encrypt
+
+# Static libraries (build artifacts)
+*.a
+
+# Large shared libraries (TensorRT libs + SLAM front-end, all >100MB)
+reference_SDK_V2.4.2/reference_ai/third_party/tensorrt/x86/TensorRT8.5.2.2/lib/
+reference_SDK_V2.4.2/relocation/lib/libfront_end.so
+reference_SDK_V2.4.2/slam/lib/libfront_end.so

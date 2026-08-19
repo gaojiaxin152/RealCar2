@@ -1,0 +1,6 @@
+ # 客户接口
+is_save_to_pcd: True 
+is_save_to_csv: True
+ruby_to_vehicle_x: 1.2
+ruby_to_vehicle_y: 0.0
+enable_debug: True  

@@ -1,0 +1,95 @@
+# format_update date: 20230921   
+calib_update_time: 2024/1/11
+sensors:
+  lidar:
+    - topic: /middle/rslidar_packets_unique              # 固定topic，必须有
+      lidar_type: RSP128  #LiDAR type - RS16, RS32, RSBP, RSHELIOS, RSHELIOS_16P, RS128, RS80, RS48, RSP128, RSP80, RSP48, RSM1, RSM1_JUMBO, RSM2, RSE1, RSBPV4
+      split_angle: 0
+      # for driving
+      is_scans_packet: true
+      is_base: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      calibration:
+        frame: lidar_tm_ruby_plus
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        y: 0
+        yaw: -1.581764936447144
+        z: 2.111091076976776
+        pitch: -0.01195014660825438
+        roll: -0.002688388340175152
+        x: 0.785
+    - topic: /front/rslidar_packets_unique                # 固定topic，必须有
+      # for reference
+      is_scans_packet: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      lidar_type: RSBPV4
+      calibration:
+        frame: lidar_fm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        pitch: -1.564756130725639
+        x: 3.507698059082031
+        z: 0.5366724729537964
+        y: 0.3298454582691193
+        yaw: 2.498404264450073
+        roll: 0.7333033084869385
+    - topic: /left/rslidar_packets_unique                # 固定topic，必须有
+      lidar_type: RSBPV4
+      # for reference
+      is_scans_packet: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      calibration:
+        frame: lidar_lm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        y: 0.7858291268348694
+        pitch: -0.003041797472852766
+        z: 1.783300995826721
+        yaw: -0.002468214370310307
+        roll: -1.580265522003174
+        x: 0.8861851692199707
+    - topic: /right/rslidar_packets_unique               # 固定topic
+      # for reference
+      is_scans_packet: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      lidar_type: RSBPV4
+      calibration:
+        frame: lidar_rm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        pitch: -0.003942641646139701
+        x: 0.8983142375946045
+        z: 1.804957628250122
+        y: -0.7306168079376221
+        yaw: 0.0006519019370898604
+        roll: 1.555098295211792
+    - topic: /back/rslidar_packets_unique                # 固定topic，必须有
+      lidar_type: RSBPV4
+      # for reference
+      is_scans_packet: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      calibration:
+        frame: lidar_bm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        pitch: -0.011533705585804
+        x: -1.032536268234253
+        z: 0.5065798759460449
+        y: -0.01375030633062124
+        yaw: -1.553342342376709
+        roll: 1.565338015556335
+  rtk:
+    imu_topic: /rs/imu
+    odom_topic: /rs/odom
+    gps_topic: /rs/gps
+    calibration:
+      frame: rtk
+      base_link: vehicle
+      euler_convention: R=Rz*Ry*Rx
+      x: 0
+      y: 0
+      z: 0
+      roll: 0
+      pitch: 0
+      yaw: 0 #程序中默认-1.570796 

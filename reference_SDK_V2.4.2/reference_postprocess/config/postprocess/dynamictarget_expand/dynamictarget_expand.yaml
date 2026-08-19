@@ -1,0 +1,4 @@
+
+# debug
+save_result: False   # 是否保存2D检测结果
+

@@ -1,0 +1,5 @@
+http_url_interface: http://10.30.62.174:5000/
+add_task_interface_name: add_task
+update_task_interface_name: update_task
+delete_task_interface_name: delete_task
+send_interval: 1000

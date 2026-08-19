@@ -1,0 +1,4 @@
+# ninja log v5
+0	5768	1716363463495164914	/media/sti/work/Ives.zhang/workspace/hd_map/MapQR/projects/mmdet3d_plugin/maptr/modules/ops/ms_deform_atten/build/temp.linux-x86_64-cpython-38/media/sti/work/Ives.zhang/workspace/hd_map/MapQR/projects/mmdet3d_plugin/maptr/modules/ops/ms_deform_atten/src/cpu/ms_deform_attn_cpu.o	5130dfcf2a41c349
+0	14500	1716363472223442523	/media/sti/work/Ives.zhang/workspace/hd_map/MapQR/projects/mmdet3d_plugin/maptr/modules/ops/ms_deform_atten/build/temp.linux-x86_64-cpython-38/media/sti/work/Ives.zhang/workspace/hd_map/MapQR/projects/mmdet3d_plugin/maptr/modules/ops/ms_deform_atten/src/cuda/ms_deform_attn_cuda.o	e55439d37f044d06
+0	22729	1716363480447740691	/media/sti/work/Ives.zhang/workspace/hd_map/MapQR/projects/mmdet3d_plugin/maptr/modules/ops/ms_deform_atten/build/temp.linux-x86_64-cpython-38/media/sti/work/Ives.zhang/workspace/hd_map/MapQR/projects/mmdet3d_plugin/maptr/modules/ops/ms_deform_atten/src/vision.o	388979785e472acc

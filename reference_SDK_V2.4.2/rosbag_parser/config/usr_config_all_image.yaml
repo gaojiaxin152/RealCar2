@@ -1,0 +1,122 @@
+#* General config *#
+general:
+  logger:
+    log_to_dir: "/home/sti/localData/ParserData" ## offline_log saved if this dir setting
+    log_mode: sync # sync or async
+    level: DEBUG  # TRACE, DEBUG, INFO, WARN, ERROR, default is INFO
+
+task_manager:
+  task_path: "/home/sti/road_data/data/new_pipeline_test/mapping_task"
+  process_clip_size: 2 # max parallel process clips of each task
+  max_process_task_size: 1 # max size of parallel process tasks
+
+
+parser:
+  strategy: MergeModeParser    # MergeModeParser, SplitModeParser, H265SplitModeParser
+  common:
+    # get_data_step: false
+    mode: SAVE # SAVE or PUB or ALL or NONE
+    pub_frequency: 10  # unit hz, only valid for SplitModeParser, when  enable_multi_thread == false, mode ==PUB
+    sync_enable: false  # if true, lidars and cameras will output synchronously
+    extract_interval: 10   #HZ based lidar, only valid when sync_enable == true
+    extract_mode: 0   # 0 ,不抽帧，输出全部同步结果，1 ,按照一点频率抽帧，2，按照输入时间list抽帧
+    enable_multi_thread: true # if use H265SplitModeParser, enable_multi_thread == true
+  sensors:
+    lidars:
+      - topic: "/middle/rslidar_packets_unique"
+        driver:
+          lidar_type: RSP128            #LiDAR type - RS16, RS32, RSBP, RS128, RS80, RSM1, RSHELIOS
+          start_angle: 0               #St1.87278484art angle of point cloud
+          end_angle: 360               #End angle of point cloud
+          split_angle: 270
+          sync_mode: true
+          min_distance: 0.2            #Minimum distance of point cloud
+          max_distance: 200            #Maximum distance of point cloud
+          use_lidar_clock: true       #True--Use the lidar clock as the message timestamp  #False-- Use the system clock as the timestamp
+      # - topic: "/lidar_tm_m1p/rslidar_scans"
+      #   driver:
+      #     lidar_type: RSM1            #LiDAR type - RS16, RS32, RSBP, RS128, RS80, RSM1, RSHELIOS
+      #     start_angle: 0               #Start angle of point cloud
+      #     end_angle: 360               #End angle of point cloud
+      #     sync_mode: true
+      #     min_distance: 0.2            #Minimum distance of point cloud
+      #     max_distance: 200            #Maximum distance of point cloud
+      #     use_lidar_clock: true       #True--Use the lidar clock as the message timestamp  #False-- Use the system clock as the timestamp
+      - topic: "/front/rslidar_packets_unique"
+        driver:
+          lidar_type: RSBPV4            #LiDAR type - RS16, RS32, RSBP, RS128, RS80, RSM1, RSHELIOS
+          start_angle: 0               #Start angle of point cloud
+          end_angle: 360               #End angle of point cloud
+          min_distance: 0.2            #Minimum distance of point cloud
+          max_distance: 200            #Maximum distance of point cloud
+          sync_mode: true
+          use_lidar_clock: true       #True--Use the lidar clock as the message timestamp  #False-- Use the system clock as the timestamp
+      - topic: "/back/rslidar_packets_unique"
+        driver:
+          lidar_type: RSBPV4            #LiDAR type - RS16, RS32, RSBP, RS128, RS80, RSM1, RSHELIOS
+          start_angle: 0               #Start angle of point cloud
+          end_angle: 360               #End angle of point cloud
+          min_distance: 0.2            #Minimum distance of point cloud
+          max_distance: 200            #Maximum distance of point cloud
+          sync_mode: true
+          use_lidar_clock: true       #True--Use the lidar clock as the message timestamp  #False-- Use the system clock as the timestamp
+      - topic: "/left/rslidar_packets_unique"
+        driver:
+          lidar_type: RSBPV4            #LiDAR type - RS16, RS32, RSBP, RS128, RS80, RSM1, RSHELIOS
+          start_angle: 0               #Start angle of point cloud
+          end_angle: 360               #End angle of point cloud
+          min_distance: 0.2            #Minimum distance of point cloud
+          max_distance: 200            #Maximum distance of point cloud
+          sync_mode: true
+          use_lidar_clock: true       #True--Use the lidar clock as the message timestamp  #False-- Use the system clock as the timestamp
+      - topic: "/right/rslidar_packets_unique"
+        driver:
+          lidar_type: RSBPV4            #LiDAR type - RS16, RS32, RSBP, RS128, RS80, RSM1, RSHELIOS
+          start_angle: 0               #Start angle of point cloud
+          end_angle: 360               #End angle of point cloud
+          min_distance: 0.2            #Minimum distance of point cloud
+          max_distance: 200            #Maximum distance of point cloud
+          sync_mode: true
+          use_lidar_clock: true       #True--Use the lidar clock as the message timestamp  #False-- Use the system clock as the timestamp
+
+    images:
+      - topic: "/camera_fm_narrow/compressed"
+      - topic: "/camera_fm_wide/compressed"
+      - topic: "/camera_bm_pinhole/compressed"
+      - topic: "/camera_lb_pinhole/compressed"
+      - topic: "/camera_lf_pinhole/compressed"
+      - topic: "/camera_rb_pinhole/compressed"
+      - topic: "/camera_rf_pinhole/compressed"
+      - topic: "/camera_fm_fisheye/compressed"
+      - topic: "/camera_bm_fisheye/compressed"
+      - topic: "/camera_lm_fisheye/compressed"
+      - topic: "/camera_rm_fisheye/compressed"
+
+    rtk:
+      imu_topic: "/rs/imu"
+      gnss_topic: "/rs/gps"
+      odom_topic: "/rs/odom"
+
+    can:
+      veh_type: lx  # lx , gac
+      topic: /can_data
+
+  save_lists:
+    - topic: "/camera_fm_wide/compressed"
+    - topic: "/camera_bm_pinhole/compressed"
+    - topic: "/camera_fm_narrow/compressed"
+    - topic: "/camera_lb_pinhole/compressed"
+    - topic: "/camera_lf_pinhole/compressed"
+    - topic: "/camera_rb_pinhole/compressed"
+    - topic: "/camera_rf_pinhole/compressed"
+    - topic: "/camera_fm_fisheye/compressed"
+    - topic: "/camera_bm_fisheye/compressed"
+    - topic: "/camera_lm_fisheye/compressed"
+    - topic: "/camera_rm_fisheye/compressed"
+
+    - topic: "/middle/rslidar_packets_unique"
+    - topic: "/front/rslidar_packets_unique"
+    - topic: "/back/rslidar_packets_unique"
+    - topic: "/left/rslidar_packets_unique"
+    - topic: "/right/rslidar_packets_unique"
+    

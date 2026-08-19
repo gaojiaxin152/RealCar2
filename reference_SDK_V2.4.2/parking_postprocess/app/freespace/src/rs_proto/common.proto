@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package robosense.reference.common;
+
+message Header{
+  double stamp_sec = 1;
+  uint32 frame_num = 2;
+}
+
+message Point3 {
+  float x = 1;
+  float y = 2;
+  float z = 3;
+}
+
+
+
+

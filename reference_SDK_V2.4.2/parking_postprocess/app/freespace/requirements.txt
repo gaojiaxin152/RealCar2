@@ -1,0 +1,12 @@
+easydict==1.10
+opencv-contrib-python==4.8.0.76
+opencv-python==4.8.0.76
+protobuf==3.19.6
+python-pcl==0.3
+pyyaml==6.0.1
+scipy==1.10.1
+torch==1.8.0
+tqdm==4.66.1
+typing-extensions==4.8.0
+Cpython==3.0.2
+python3-pcl==0.3

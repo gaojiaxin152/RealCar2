@@ -1,0 +1,357 @@
+[
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build",
+  "command": "/usr/bin/c++  -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DINSTALL_PATH=\\\"/home/sti/workspace/rs_sdk_parking_infer\\\" -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -DUSE_KEY=1 -I/home/sti/code/rs_sdk_parking_infer/build -I/home/sti/code/rs_sdk_parking_infer -I/home/sti/code/rs_sdk_parking_infer/modules/rs_encrypter/include -I/home/sti/code/rs_sdk_parking_infer/modules/file_sync/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4 -isystem /usr/include/jsoncpp   -std=c++14 -O3   -std=c++14 -o CMakeFiles/bev_parking_infer.dir/demo/bev_parking_infer.cpp.o -c /home/sti/code/rs_sdk_parking_infer/demo/bev_parking_infer.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/demo/bev_parking_infer.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build",
+  "command": "/usr/bin/c++  -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DINSTALL_PATH=\\\"/home/sti/workspace/rs_sdk_parking_infer\\\" -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -DUSE_KEY=1 -I/home/sti/code/rs_sdk_parking_infer/build -I/home/sti/code/rs_sdk_parking_infer -I/home/sti/code/rs_sdk_parking_infer/modules/rs_encrypter/include -I/home/sti/code/rs_sdk_parking_infer/modules/file_sync/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4 -isystem /usr/include/jsoncpp   -std=c++14 -O3   -std=c++14 -o CMakeFiles/bev_generate.dir/demo/demo_bev_generate.cpp.o -c /home/sti/code/rs_sdk_parking_infer/demo/demo_bev_generate.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/demo/demo_bev_generate.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build",
+  "command": "/usr/bin/c++  -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DINSTALL_PATH=\\\"/home/sti/workspace/rs_sdk_parking_infer\\\" -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -DUSE_KEY=1 -I/home/sti/code/rs_sdk_parking_infer/build -I/home/sti/code/rs_sdk_parking_infer -I/home/sti/code/rs_sdk_parking_infer/modules/rs_encrypter/include -I/home/sti/code/rs_sdk_parking_infer/modules/file_sync/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4 -isystem /usr/include/jsoncpp   -std=c++14 -O3   -std=c++14 -o CMakeFiles/ipm_generate.dir/demo/demo_ipm_generate.cpp.o -c /home/sti/code/rs_sdk_parking_infer/demo/demo_ipm_generate.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/demo/demo_ipm_generate.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/dump_catcher/demangle.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/dump_catcher/demangle.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/dump_catcher/demangle.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/dump_catcher/signalhandler.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/dump_catcher/signalhandler.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/dump_catcher/signalhandler.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/dump_catcher/symbolize.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/dump_catcher/symbolize.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/dump_catcher/symbolize.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/file_utils/file_reader.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/file_utils/file_reader.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/file_utils/file_reader.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/file_utils/file_writer.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/file_utils/file_writer.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/file_utils/file_writer.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/global/configure_manager.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/global/configure_manager.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/global/configure_manager.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/init.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/init.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/init.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/async_logger.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/async_logger.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/async_logger.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/common.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/common.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/common.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/detail/circular_q.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/circular_q.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/circular_q.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/detail/file_helper.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/file_helper.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/file_helper.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/detail/log_msg.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/log_msg.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/log_msg.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/detail/mpmc_blocking_queue.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/mpmc_blocking_queue.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/mpmc_blocking_queue.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/detail/os.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/os.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/os.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/detail/registry.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/registry.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/registry.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/detail/thread_pool.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/thread_pool.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/detail/thread_pool.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/formatter.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/formatter.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/formatter.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/log.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/log.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/log.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/logger.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/logger.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/logger.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/sinks/base_sink.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/sinks/base_sink.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/sinks/base_sink.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/sinks/file_sink.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/sinks/file_sink.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/sinks/file_sink.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/sinks/terminal_sink.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/sinks/terminal_sink.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/sinks/terminal_sink.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/logger/stream_logger.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/stream_logger.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/logger/stream_logger.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/register.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/register.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/register.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/thread/thread_worker.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/thread/thread_worker.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/thread/thread_worker.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/timer/duration.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/duration.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/duration.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/timer/rate.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/rate.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/rate.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/timer/time.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/time.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/time.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/timer/timer.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/timer.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/timer.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_utils_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_utils.dir/src/rally/utils/timer/timing_wheel.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/timing_wheel.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/src/rally/utils/timer/timing_wheel.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/aabox2d.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/aabox2d.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/aabox2d.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/angle.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/angle.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/angle.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/box2d.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/box2d.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/box2d.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/concave2d.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/concave2d.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/concave2d.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/delaunator.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/delaunator.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/delaunator.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/details/sin_table.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/details/sin_table.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/details/sin_table.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/geo_utils.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/geo_utils.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/geo_utils.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/geometry.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/geometry.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/geometry.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/hungarian_optimizer.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/hungarian_optimizer.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/hungarian_optimizer.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/line_segment2d.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/line_segment2d.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/line_segment2d.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/algorithm/geometry/polygon2d.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/polygon2d.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/algorithm/geometry/polygon2d.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/concurrency/atomic_rw_lock.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/concurrency/atomic_rw_lock.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/concurrency/atomic_rw_lock.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/concurrency/thread_pool.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/concurrency/thread_pool.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/concurrency/thread_pool.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/containers/dynamic_bitset.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/containers/dynamic_bitset.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/containers/dynamic_bitset.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/containers/matrix.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/containers/matrix.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/containers/matrix.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_core_EXPORTS -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/usr/include/eigen3 -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include   -std=c++14 -O3 -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_core.dir/src/rally/core/containers/short_array.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/containers/short_array.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/src/rally/core/containers/short_array.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/algo/algo.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/algo/algo.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/algo/algo.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/algo/crop.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/algo/crop.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/algo/crop.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/algo/geo_algo.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/algo/geo_algo.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/algo/geo_algo.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/basic_ops/basic_ops.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_ops/basic_ops.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_ops/basic_ops.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/basic_type/object.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_type/object.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_type/object.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/basic_type/odom.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_type/odom.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_type/odom.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/basic_type/rotated_box.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_type/rotated_box.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_type/rotated_box.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/basic_type/rotated_box_info.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_type/rotated_box_info.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/basic_type/rotated_box_info.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/camera_model/fisheye_model.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/camera_model/fisheye_model.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/camera_model/fisheye_model.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/camera_model/pinhole_model.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/camera_model/pinhole_model.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/camera_model/pinhole_model.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/common/common.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/common/common.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/common/common.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/msg/msg.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/msg/msg.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/msg/msg.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/refine_box/refine_box.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/refine_box/refine_box.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/refine_box/refine_box.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/refine_box/simple_refine_box.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/refine_box/simple_refine_box.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/refine_box/simple_refine_box.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/undistort/dynamic_compensation.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/dynamic_compensation.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/dynamic_compensation.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/undistort/m1_compensation.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/m1_compensation.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/m1_compensation.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/undistort/points_undistort.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/points_undistort.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/points_undistort.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/undistort/pose_interp.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/pose_interp.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/pose_interp.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Drally_common_EXPORTS -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++14 -std=c++14 -W -o CMakeFiles/rally_common.dir/src/rally/undistort/static_undistort.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/static_undistort.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/src/rally/undistort/static_undistort.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/file_sync",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Dfile_sync_EXPORTS -Dqh_QHpointer -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/file_sync -I/home/sti/code/rs_sdk_parking_infer/modules/file_sync -I/home/sti/code/rs_sdk_parking_infer/modules/file_sync/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4 -isystem /usr/include/jsoncpp   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++17 -w -std=c++14 -W -std=c++17 -o CMakeFiles/file_sync.dir/include/sophus/example_ensure_handler.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/file_sync/include/sophus/example_ensure_handler.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/file_sync/include/sophus/example_ensure_handler.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/file_sync",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Dfile_sync_EXPORTS -Dqh_QHpointer -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/file_sync -I/home/sti/code/rs_sdk_parking_infer/modules/file_sync -I/home/sti/code/rs_sdk_parking_infer/modules/file_sync/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4 -isystem /usr/include/jsoncpp   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++17 -w -std=c++14 -W -std=c++17 -o CMakeFiles/file_sync.dir/src/common.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/file_sync/src/common.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/file_sync/src/common.cpp"
+},
+{
+  "directory": "/home/sti/code/rs_sdk_parking_infer/build/modules/file_sync",
+  "command": "/usr/bin/c++  -DDEBUG_LEVEL=0 -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -DPROJECT_PATH=\\\"/home/sti/code/rs_sdk_parking_infer\\\" -Dfile_sync_EXPORTS -Dqh_QHpointer -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -I/home/sti/code/rs_sdk_parking_infer/build/modules/file_sync -I/home/sti/code/rs_sdk_parking_infer/modules/file_sync -I/home/sti/code/rs_sdk_parking_infer/modules/file_sync/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_utils/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_core/include -I/home/sti/code/rs_sdk_parking_infer/modules/rally/rally_common/include -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/pcl-1.10 -isystem /usr/include/eigen3 -isystem /usr/include/ni -isystem /usr/include/openni2 -isystem /usr/include/opencv4 -isystem /usr/include/jsoncpp   -std=c++14 -O3  -O3 -DNDEBUG -fPIC   -std=c++17 -w -std=c++14 -W -std=c++17 -o CMakeFiles/file_sync.dir/src/file_sync.cpp.o -c /home/sti/code/rs_sdk_parking_infer/modules/file_sync/src/file_sync.cpp",
+  "file": "/home/sti/code/rs_sdk_parking_infer/modules/file_sync/src/file_sync.cpp"
+}
+]

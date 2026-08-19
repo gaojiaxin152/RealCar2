@@ -1,0 +1,52 @@
+lidar:
+  - lidar_config:
+      model: RS128
+      difop_packet_topic: /0/rslidar_packets_difop
+      calibration:
+        x: 73.384
+        y: 25.878
+        pitch: 0.013055993129827
+        roll: 0.006018986459821463
+        z: 5.12
+        yaw: 3.124599933624268
+      packet_topic: /0/rslidar_packets
+      frame_id: /middle_lidar
+  - lidar_config:
+      model: RS128
+      calibration:
+        yaw: 1.713633000000002
+        y: -34.984
+        x: 54.6
+        z: 5.241320999999989
+        roll: -0.010378
+        pitch: 0.03505200000000001
+      packet_topic: /1/rslidar_packets
+      frame_id: /lidar1
+      difop_packet_topic: /1/rslidar_packets_difop
+  - lidar_config:
+      is_base: true
+      calibration:
+        roll: -0.00698
+        yaw: 0
+        z: 5.49
+        pitch: -0.02094
+        x: 0
+        y: 0
+      model: RS128
+      packet_topic: /2/rslidar_packets
+      difop_packet_topic: /2/rslidar_packets_difop
+      frame_id: /right_lidar
+  - lidar_config:
+      frame_id: /right1_lidar
+      packet_topic: /3/rslidar_packets
+      difop_packet_topic: /3/rslidar_packets_difop
+      model: RS128
+      calibration:
+        z: 4.056624
+        yaw: -1.898213
+        pitch: -0.005222
+        x: 22.925
+        roll: -0.01145
+        y: 50.014
+
+mode: "v2r"

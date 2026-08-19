@@ -1,0 +1,45 @@
+      
+# # Configure the name of the module that needs to be run, ie the class name
+
+- RoadEdgeDetection:    # 路沿检测模块
+    debug: True         # 路沿检测模块是否以debug模式运行，仅限开发人员修改
+- OfflineCluster:       # 重聚类模块
+    debug: True         # 重聚类模块是否以debug模式运行，仅限开发人员修改
+- LidarTracking:        # 跟踪模块
+    debug: True         # 跟踪模块是否以debug模式运行，仅限开发人员修改
+- ObstacleDetection:    # 障碍物检测模块
+    debug: True         # 障碍物检测模块是否以debug模式运行，仅限开发人员修改
+- CppOversegMerge:      # 过分割模块
+    debug: True         # 过分割模块是否以debug模式运行，仅限开发人员修改
+- LidarRetracking:      # 重跟踪模块
+    debug: True         # 重跟踪模块是否以debug模式运行，仅限开发人员修改
+- FeatureShare:         # 特征检测模块
+    debug: True         # 特征检测模块是否以debug模式运行，仅限开发人员修改
+- BoxOptimize:          # 框优化模块
+    debug: True         # 框优化模块是否以debug模式运行，仅限开发人员修改
+- CategoryCorrection:   # 类别修正模块
+    debug: True         # 类别修正模块是否以debug模式运行，仅限开发人员修改
+- RepairFalseNegative:  # 漏检修正模块
+    debug: True         # 漏检修正模块是否以debug模式运行，仅限开发人员修改
+- OverlapRemove:        # 重复检测修正模块
+    debug: True         # 重复检测修正模块是否以debug模式运行，仅限开发人员修改
+- LaneDetection:        # 车道线检测模块
+    debug: True         # 车道线检测模块是否以debug模式运行，仅限开发人员修改
+- LaneExpand:           #车道线检测扩展相机模块，需要相机到雷达的标定参数
+    debug: True         #车道线检测扩展模块是否以debug模式运行，仅限开发人员修改
+- AssignLane:           # 车道模块
+    debug: True         # 车道模块是否以debug模式运行，仅限开发人员修改
+- TrafficlightDetection: #红绿灯检测模块，需要相机到雷达的标定参数
+   debug: True          #红绿灯检测模块是否以debug模式运行，仅限开发人员修改
+- DynamictargetExpand:           #动态目标拓展模块，需要相机到雷达的标定参数
+   debug: True         #动态目标拓展模块是否以debug模式运行，仅限开发人员修改
+
+
+# 由动目标模块替换，下述模块废弃不用
+# - CategoryExpand:      # 类别拓展模块
+#    debug: True        # 类别拓展模块是否以debug模式运行，仅限开发人员修改
+
+# 新AI检测freespace模块替换，下述模块废弃不用
+# - ROI2FreeSpace:        # 可行驶区域模块
+#    debug: True          # 可行驶区域模块是否以debug模式运行，仅限开发人员修改
+

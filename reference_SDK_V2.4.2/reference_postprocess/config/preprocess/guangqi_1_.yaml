@@ -1,0 +1,52 @@
+rtk_odom:
+  topic: /ins/rs/odom
+gps:
+  calibration:
+    z: -0.124
+    yaw: 0
+    y: -0.012
+    pitch: 0
+    roll: 0
+    x: 0.012
+  topic: /ins/rs/gps
+imu:
+  topic: /ins/rs/imu
+lidar:
+  - lidar_config:
+      packet_topic: /lidar_tm_ruby_plus/rslidar_scans
+      is_scans_packet: true
+      model: RSP128
+      calibration:
+        x: 1.227
+        pitch: 0.006435000289203718
+        yaw: 1.545505046844482
+        z: 1.996841
+        y: -0
+        roll: -0.001527999876998365
+      difop_packet_topic: /middle/rslidar_packets_difop
+      # frame_id: /middle_lidar
+      is_base: true
+  # - lidar_config:
+  #     difop_packet_topic: /left/rslidar_packets_difop
+  #     packet_topic: /left/rslidar_packets
+  #     frame_id: /left_lidar
+  #     calibration:
+  #       z: 0.86
+  #       x: 2.462
+  #       yaw: 3.116
+  #       pitch: -0.519
+  #       roll: 1.594
+  #       y: 0.868
+  #     model: RSBP
+  # - lidar_config:
+  #     frame_id: /right_lidar
+  #     model: RSBP
+  #     calibration:
+  #       pitch: -0.522
+  #       z: 0.832
+  #       x: 2.46199999999999
+  #       roll: -1.592
+  #       y: -0.868
+  #       yaw: 3.130000000000002
+  #     packet_topic: /right/rslidar_packets
+  #     difop_packet_topic: /right/rslidar_packets_difop

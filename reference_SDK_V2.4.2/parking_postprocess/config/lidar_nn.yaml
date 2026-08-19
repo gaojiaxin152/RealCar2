@@ -1,0 +1,12 @@
+# ==================== instance config ==================== #
+# 在pcd文件夹下保存bin文件，数据格式为int32，记录每个点云的语义
+# 默认为false，保存结果 -1=non_ground 0=ground
+# 如果为true: -1=non_ground 0=ground 1~n=object_idx
+generate_object_instance: true
+
+# ==================== strategy config ==================== #
+strategy: Galaxy3D
+Galaxy3D:
+  model: Galaxy_9489_110e.encrypt     # 模型路径 config/deepmodel/lidar_nn/${strategy}LidarNN/${model}
+#  model: Galaxy_9489_110e.engine     # 模型路径 config/deepmodel/lidar_nn/${strategy}LidarNN/${model}
+  use_cuda: true                      # 预处理和后处理是否使用cuda加速

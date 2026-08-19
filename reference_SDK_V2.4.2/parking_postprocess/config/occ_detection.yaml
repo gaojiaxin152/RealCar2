@@ -1,0 +1,9 @@
+occ_detection:
+  veh_distance_thresh: 2  # 用于取关键帧，pose前进步长
+
+  point_num_thresh: 1000 # 筛选点数
+
+  delta_height_thresh: 0.5 # 筛选高度 [距离地面]
+
+  debug_vis: False
+

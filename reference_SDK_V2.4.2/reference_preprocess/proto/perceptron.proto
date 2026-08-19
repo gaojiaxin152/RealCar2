@@ -1,0 +1,58 @@
+syntax = "proto3";
+
+package robosense.reference;
+import "proto/common.proto";
+import "proto/localization.proto";
+
+message Perceptron {
+  robosense.reference.common.Header header = 1;
+  int32 id = 2;  // obstacle detection ID, only valid for one frame, i.e., will be reinit every frame.
+  robosense.reference.common.Point3 center = 3;  // obstacle geometry center position in global coordinate in meters.
+  float length = 5;  // obstacle length in meters, is always >= "width".
+  float width = 6;  // obstacle width in meters.
+  float height = 7;  // obstacle height in meters.
+  robosense.reference.common.Point3 direction = 8; // obstacle normalized direction in global coordinate; when without tracking, it parallel to the length edge direction.
+  bool is_tracked = 10; // obstacle tracking state: tracked succeed or not, if not, the tracking information is not reliable.
+  int32 track_id = 11;  // obstacle tracking ID, valid accross frame sequence all the time.
+  robosense.reference.common.Point3 velocity = 12; // obstacle velocity in global coordinate with unit m/s.
+  robosense.reference.common.Point3 acceleration = 13; // obstacle acceleration in global coordinate with unit m/s^2.
+  float angular_velocity = 14; // angular velocity with radian in global coordinate with unit rad/s.
+
+  enum Type {
+      UNKNOWN = 0; // unclassified or can not classified obstacles
+      PEDESTRIAN = 1; // single separated pedestrian, unseparated group of persons are not included.
+      BICYCLE = 2;  // people riding bike or motor bike
+      CAR = 3; // small personal vehicle, like car, suv or small van
+      TRUCK_BUS = 4;  // truck or bus or other cargo carrier.
+    };
+
+  Type type = 21; // obstacle type from classification module: 0 is unknow, 1 is pedestrian, 2 is bicycle, 3 is small vehicle and 4 is big vehicle.
+  int32 road_id = 26; //-2 -1 0 1 2
+  int32 lane_id = 27;
+  bool is_radar_matching = 29;
+  robosense.reference.common.Point3 radar_velocity = 30;
+  int32 source_type = 31;
+  string reserve_info = 32;
+  float reserve_score = 33;
+  int32 reserve_type = 34;
+  float yaw = 35;
+  robosense.reference.common.Point3 anchor = 36;
+  float type_confidence = 37;
+  repeated robosense.reference.common.Point3 polygon = 38;
+  }
+
+
+message PerceptronSet {
+  robosense.reference.common.Header header = 1;
+  robosense.reference.localization.Pose pose = 2;
+  robosense.reference.localization.Twist twist = 3;
+  repeated Perceptron perceptron = 4;  // Array of percepted obstacles
+}
+
+
+message AllPerceptronSets {
+  string frame_id = 1;
+  repeated PerceptronSet percept_set = 2;
+  string module_name = 3; 
+  string ref_version = 4; 
+}

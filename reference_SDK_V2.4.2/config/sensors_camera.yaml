@@ -1,0 +1,294 @@
+# format_update date: 20230921   
+calib_update_time: 2024/1/11
+
+camera_cfg_for_SDK:
+  color_map:
+    front: /camera_fm_wide/compressed
+    back: /camera_bm_fisheye/compressed
+    left: /camera_lm_fisheye/compressed
+    right: /camera_rm_fisheye/compressed
+  target_detection:
+    front: /front_wide/compressed
+    back: /camera_bm_fisheye/compressed
+    left: /camera_lm_fisheye/compressed
+    right: /camera_rm_fisheye/compressed
+
+sensors:
+  lidar:
+    - topic: /middle/rslidar_packets_unique              # 固定topic，必须有
+      lidar_type: RSP128  #LiDAR type - RS16, RS32, RSBP, RSHELIOS, RSHELIOS_16P, RS128, RS80, RS48, RSP128, RSP80, RSP48, RSM1, RSM1_JUMBO, RSM2, RSE1, RSBPV4
+      split_angle: 0
+      # for driving
+      is_scans_packet: true
+      is_base: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      calibration:
+        frame: lidar_tm_ruby_plus
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        z: 2.124565270539626
+        roll: 0.003406660631299019
+        yaw: -1.574408888816833
+        pitch: 0.004684511731526641
+        y: 0
+        x: 0.88
+    - topic: /front/rslidar_packets_unique                # 固定topic，必须有
+      # for reference
+      is_scans_packet: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      lidar_type: RSBPV4
+      calibration:
+        frame: lidar_fm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        z: 0.47
+        y: -0.04000000000000001
+        x: 3.999999999999999
+        yaw: -1.557
+        pitch: -0.02200000000000001
+        roll: -1.564999999999998
+    - topic: /left/rslidar_packets_unique                # 固定topic，必须有
+      lidar_type: RSBPV4
+      # for reference
+      is_scans_packet: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      calibration:
+        frame: lidar_lm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        x: 0.952
+        z: 1.844
+        pitch: 0.002
+        yaw: 0.003
+        y: 0.6820000000000001
+        roll: -1.563
+    - topic: /right/rslidar_packets_unique               # 固定topic
+      # for reference
+      is_scans_packet: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      lidar_type: RSBPV4
+      calibration:
+        frame: lidar_rm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        x: 0.908
+        z: 1.83
+        y: -0.664
+        pitch: 0.016
+        roll: 1.559999999999999
+        yaw: -0.016
+    - topic: /back/rslidar_packets_unique                # 固定topic，必须有
+      lidar_type: RSBPV4
+      # for reference
+      is_scans_packet: true
+      difop_packet_topic: /middle/rslidar_packets_difop
+      calibration:
+        frame: lidar_bm_bp
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        yaw: 1.573999999999999
+        pitch: 0.008000000000000011
+        x: -1.012
+        z: 0.536
+        roll: -1.595
+        y: 0.046
+  camera:
+    - topic: /camera_f_pinhole/compressed
+      parse: false
+      lane_detection_used: false
+      calibration:
+        frame: front_camera
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        type: original
+        CameraExt:
+          x: 0.9727859657810034
+          y: 0.08756868470220806
+          z: 1.5710653022080212
+          roll: 1.5904148012812795
+          pitch: -3.136143287548748
+          yaw: 1.5710653022080212
+        CameraIntMat: [991.03591,   0.     , 986.68009,
+           0.     , 992.61996, 513.52719,
+           0.     ,   0.     ,   1.     ]
+        DistCoeff: [-0.284928, 0.057751, -0.003372, -0.002305, 0.000000]
+        ImageSize: [1920, 1080]
+      time_compensation: 0.033                              # 相机的触发到曝光时间的补偿，对于森云：鱼眼是0.073，正常相机是0.033
+      time_compensation_checked: false
+    - topic: /camera_b_pinhole/compressed
+      parse: false
+      calibration:
+        frame: back_camera
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        type: original
+        CameraExt:
+          x: 0.8744199400904232
+          y: 0.04983095679566171
+          z: 1.9663339413446514
+          roll: -1.5499276655283798
+          pitch: 0.02145995057228664
+          yaw: 1.5402386350815784
+        CameraIntMat: [995.90282,   0.     , 994.28042,
+           0.     , 997.30614, 505.82868,
+           0.     ,   0.     ,   1.     ]
+        DistCoeff: [-0.291973, 0.059891, -0.001200, -0.005561, 0.000000]
+        ImageSize: [1920, 1080]
+      time_compensation: 0.033                              # 相机的触发到曝光时间的补偿，对于森云：鱼眼是0.073，正常相机是0.033
+      time_compensation_checked: false
+    - topic: "/camera_bm_fisheye/compressed"                # 固定topic，必须有
+      colormap_direction: "back"                   #front, left, back ,right
+      parse: true
+      calibration:
+          frame: "camera_bm_fisheye"
+          base_link: "vehicle"
+          euler_convention: "R=Rz*Ry*Rx"
+          type: "original"
+          CameraExt:
+            x: -1.0409306769192301
+            y: 0.008327277298821982
+            z: 0.6423129316738136
+            roll: -1.5700417014703842
+            pitch: 0.004508441912870388
+            yaw: 1.5712627597351003
+          CameraIntMat: [513.1877424072951,   0.     , 960.7966428031555,
+           0.     , 511.4374972013555, 545.6814877676588,
+           0.     ,   0.     ,   1.     ]
+          DistCoeff: [0.1314380808534276, -0.03525641418491184, -0.0003587012339295078, 0.0005834113207623091]
+          ImageSize: [1920, 1080]
+      time_compensation: 0.073
+      time_compensation_checked: false
+    - topic: "/camera_rm_fisheye/compressed"                # 固定topic，必须有
+      colormap_direction: "right"                   #front, left, back, right
+      parse: true
+      calibration:
+          frame: "camera_rm_fisheye"
+          base_link: "vehicle"
+          euler_convention: "R=Rz*Ry*Rx"
+          type: "original"
+          CameraExt:
+            x: 0.8598170629876505
+            y: -0.7556535867981913
+            z: 1.738886543657266
+            roll: -2.100142052716588
+            pitch: -0.006772299209286157
+            yaw: 3.1254181973385244
+          CameraIntMat: [ 510.2892460580921,   0.     , 965.0644319144893,
+           0.     , 509.1212491388414, 546.158745622291,
+           0.     ,   0.     ,   1.     ]
+          DistCoeff: [0.1337849633646472, -0.03690088041454496, 0.001033617917039229, 0.0001858267382954971]
+          ImageSize: [1920, 1080]
+      time_compensation: 0.073
+      time_compensation_checked: false
+    - topic: "/camera_lm_fisheye/compressed"                # 固定topic，必须有
+      colormap_direction: "left"                   #front, left, back ,right
+      parse: true
+      calibration:
+          frame: "camera_lm_fisheye"
+          base_link: "vehicle"
+          euler_convention: "R=Rz*Ry*Rx"
+          type: "original"
+          CameraExt:
+            x: 0.8476331874217892
+            y: 0.7024102505191949
+            z: 1.739827321717196
+            roll: -2.0738488302547315
+            pitch: 0.006324478617341284
+            yaw: 0.02369698334943936
+          CameraIntMat: [513.1665426107011,    0.     , 949.9392742214061,
+            0.     , 511.9010191198746,  522.7393332804797,
+            0.     ,    0.     ,    1.     ]
+          DistCoeff: [0.1325578583077176,-0.03649755889302481, 0.0004017538020867507, 0.0003640080659537967]
+          ImageSize: [1920, 1080]
+      time_compensation: 0.073
+      time_compensation_checked: false
+    - topic: /camera_fm_wide/compressed                # 固定topic，必须有
+      colormap_direction: "front"                   #front, left, back ,right
+      lane_detection_used: true
+      CameraModel: pinhole
+      parse: true
+      calibration:
+        frame: camera_fm_wide
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        type: original
+        CameraExt:
+          x: 1.1857926691816059
+          y: -0.07479657263602273
+          z: 1.9188489567003795
+          roll: 1.5988698917139128
+          pitch: 3.1352117657032736
+          yaw: 1.5745996183099156
+        CameraIntMat: [3734.40447,    0.     , 1926.28138,
+            0.     , 3738.18545, 1090.81355,
+            0.     ,    0.     ,    1.     ]
+        DistCoeff: [-0.357336, 0.013848, 0.002264, -0.000824, 0.000000]
+        ImageSize: [3840, 2160]
+      time_compensation: 0.033
+      time_compensation_checked: false
+    - topic: /camera_l_pinhole/compressed
+      parse: false
+      calibration:
+        frame: left_camera
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        type: original
+        CameraExt:
+          x: 0.8317700836762515
+          y: 0.4764479260721535
+          z: 1.7976603915167435
+          roll: 1.5962093173128797
+          pitch: -3.1371968366604976
+          yaw: 3.1232530054777627
+        CameraIntMat: [1008.03113,    0.     ,  960.3398 ,
+            0.     , 1009.93873,  494.97942,
+            0.     ,    0.     ,    1.     ]
+        DistCoeff: [-0.301311, 0.061315, 0.000999, -0.001743, 0.000000]
+        ImageSize: [1920, 1080]
+      time_compensation: 0.033
+      time_compensation_checked: false
+    - topic: /camera_r_pinhole/compressed
+      parse: false
+      calibration:
+        frame: right_camera
+        base_link: vehicle
+        euler_convention: R=Rz*Ry*Rx
+        type: original
+        CameraExt:
+          x: 0.7905196663295534
+          y: -0.4922156700848716
+          z: 1.8268777953712163
+          roll: -1.5514324412265865
+          pitch: 0.0071736641128334186
+          yaw: 3.131473629818694
+          # x: 0
+          # y: 0
+          # z: 0
+          # roll: 0
+          # pitch: 0
+          # yaw: 0     
+        CameraIntMat: [1022.23916,    0.     ,  960.60579,
+            0.     , 1024.25939,  560.19049,
+            0.     ,    0.     ,    1.     ]
+        DistCoeff: [-0.312097, 0.069047, 0.000136, 0.001704, 0.000000]
+        # CameraIntMat: [1010.98239,    0.     ,  961.31367,
+        #     0.     , 1009.92214,  569.32346,
+        #     0.     ,    0.     ,    1.     ]
+        # DistCoeff: [-0.288818, 0.056755, 0.000129, 0.000247, 0.000000]
+        ImageSize: [1920, 1080]
+      time_compensation: 0.033
+      time_compensation_checked: false
+  rtk:
+    imu_topic: /rs/imu
+    odom_topic: /rs/odom
+    gps_topic: /rs/gps
+    calibration:
+      frame: rtk
+      base_link: vehicle
+      euler_convention: R=Rz*Ry*Rx
+      x: 0
+      y: 0
+      z: 0
+      roll: 0
+      pitch: 0
+      yaw: 0 #程序中默认-1.570796 

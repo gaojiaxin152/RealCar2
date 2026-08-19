@@ -1,0 +1,71 @@
+
+
+DATA_CONFIG:
+  imu_unit_type: 0                          #imu 角速度单位为 弧度；值为0,单位为角度,则值为1
+  imu_z_up: 1                               #imu z轴与lidar的z轴同向；值为1,朝向相反,则值为-1 
+  speed_unit_type: 0                        #车速的单位：如果是m/s,值为0,如果是km/h,值为1
+  use_imu_only: 0                           #值为1，只使用IMU数据（此时要求为低速运动模型）;值为0，使用IMU+车速
+  use_rtk_odom: 1                           #值为1，使用rtk输出的里程计；值为0，使用单独的IMU和局部车速（车轮速度）
+
+
+LIDAR_CALI_POSE:                           #单帧lidar标定信息，根据标定姿态对原始局部点云做旋转后在存储，若注释掉，则直接存储原始点云
+  angle_is_rad: -1                          #值为1，输入标定姿态的角度单位为弧度制；值为0，输入标定姿态的角度单位为角度制; 值为-1，则不进行点云标定转换，默认值为-1
+  t_roll: 0
+  t_pitch: 0
+  t_yaw: 0
+  t_x: 0
+  t_y: 0
+  t_z: 0
+             
+MAPPING_MODE:
+  gpu_is_on: false                          #使用gpu,值为true；不使用gpu,值为false，默认为false(程序会自动检测 系统是否已安装显卡)
+  omp_is_on: false                           #使用omp,值为true；不使用omp,值为false，默认为false(omp版本速度更快，精度有所下降)
+  odometry_is_on: false                     #使用辅助里程计,值为true；不使用,值为false，默认为false(程序会自动检 是否存在odometrt_pose.txt)
+  lidar_loop_is_on: true                    #使用lidar检测潜在闭环,值为true；不使用,值为false，默认为true(程序会自动检 lidar_loop.txt)
+  visual_is_on: false                       #有辅助视觉信息,值为true；无视觉信息,值为false，默认为false(程序会自动检测 是否存在visual_loop.txt)
+  ground_is_on: true
+  save_correction_local_laser: true         #是否存储经运动补偿或滤波的局部点云，默认为true,存储；设置为false则不存储（覆盖local_laser中的原始点云）
+  robot_model: false                        #如果是乘用车模型，设置为false;如是小机器人模型，设置为true，默认为false
+  imu_speed_is_on: true                     #imu和speed 频率均高于20hz，设置为true,否则设置为false，默认为false
+  fusion_lidar: false                       #lidar为(两个或以上lidar的)融合点云，设置为true;如果是单个LIDAR(RS16,RS32,MEMS)则设置为false ，默认为false
+  gps_type: 2                               #gps 质量类型:默认为0，不使用gps;设置为1时，gps非高精度，与IMU不是同步的；设置为2时，为RTK，且与IMU同步，精度较高
+ 
+MAPPING_CONFIG:
+  lidar_height: 2.0                          #lidar 安装高度,mapping的姿态高度会以lidar安装高度为起点
+  # start_frame: 4000                        #可人为设定建图的起始帧和结束帧（若注销这两行的参数，则默认用第一步获取的全部lidar数据进行建图）
+  # end_frame: 7000
+  # rtk_center_in_lidar_coordinate_x: -1.42    #预先标定的数值,请设置use_rtk_odom为true （全部注释，则程序启用无标定信息版本点gps约束）
+  # rtk_center_in_lidar_coordinate_y: 0.0              
+
+OPTIMIZATION_CONFIG:
+  # start_frame: 0                         #可人为设定优化显示的起始帧和结束帧（若注销这两行的参数，则默认用全部pose数据）
+  # end_frame: 7010
+  increase_z_for_show: 0                    #闭环重复路径较多时，为了调试方便，根据帧号顺序对pose的ｚ值进行放大，用错层的方式显示重叠的路段，方便观察帧号
+  key_dis_th: 1                             #以此距离阈值筛选关键帧进行显示
+  add_human_loop_pair: 1                    #设置为0 : 不添加人工闭环约束；设置为1 : 添加人工闭环约束；默认为1；（会自动检测是否有 human_add_loop_pair.txt）
+  check_loop: 1                             #设置为0 : 不进行全局闭环检测；设置为1 : 进行全局闭环检测；默认为1；
+  check_map_loop: 1                         #设置为0 : 不进行块地图闭环检测；设置为1 : 进行块地图闭环检测；默认为1；
+  add_ground_constraint_type: 2             #设置为0 : 不加地面约束； 设置为1 ： 地面约束为lidar高度； 设置为2 ：地面约束为current_pose.z; 默认为2
+
+MAP_GENERATE:
+  load_pose_type: 0                         #设置为0 : 使用后端优化全局姿态(mapping)生成地图； 设置为1 ： 使用二次全局优化后全局姿态((optimization))；默认为0
+  version : 1                               #设置为0,生成v0.0.1版本定位地图;设置为1,生成对应v0.0.2版本定位地图，设置为2，生成v0.1.0版本定位地图
+  keyframe_dis_th: 0.1                      #设置为0,则用全部数据生成地图;设置为任意正数，则用该值作为关键帧的距离阈值，只生成由关键帧组成的地图 
+  rtk_map: true                             #建图过程中使用了RTK约束(gps_type设置为2)，则设置为true;否则设置为false
+  save_single_global_cloud: true            #设置为true，则存储转换到全局的单帧点云数据，默认为true；设置为false，则不存储
+  laser_downsample_param: 0.01              #单帧点云降采样的参数，设置为0，则不滤波；设置为小于1的数值，则按该比例降采样，默认值为0.1
+  laser_range_filter_radius: 3              #对单帧点云设定半径内的点去除（去除一些固定遮挡障碍物),默认为0时，不做过滤；数值>0，则以该参数进行半径范围内点云去除滤波
+  map_statistical_filter_param: 0           #对整幅地图做统计滤波去除散点的参数，默认为0，此时不滤波；数值>0，则以该参数进行统计滤波
+  plane_map_type: -1                        #生成压缩到地面高度的地图;默认值为-1，是生成正常3D地图，设为>-1的值，则生成压缩地图
+  localization_map_type: 2                  #生成定位所需特征地图类型，设置为0，不生成；设置为1，生成CPU版本定位所需rsmap；设置为2,生成GPU版本定位所需gridmap。默认为0
+
+GRID_MAP_GENERATE:
+  gridmap_version: 1                          # 0 --> lossless map 1 --> lossy map
+  resolution_xy: 0.15                         # the gridmap x&y resolution : car 0.15; robot 0.08; default = 0.15
+  resolution_a: 0.15                          # the gridmap altitude resolution; default = 0.15 
+  resolution_i: 1.0                           # the gridmap intensity resolution; default = 1 
+  apply_smooth: false                         # if set true, the map have fewer holes; default = false
+  filter_points: 6                            # the grid cell min point number; default = 6
+  grid_statistical_filter: 0                  # grid statistical fitler 0 --> not use; 1 --> use filter ; default = 0
+  nearby_grid_num: 30                         # the nearby grid number calcualte  ; default = 30
+  std_mul: 1.0                                # the variance coefficient; default = 1  

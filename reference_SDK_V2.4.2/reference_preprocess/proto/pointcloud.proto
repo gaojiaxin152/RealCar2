@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package robosense.reference.sensors;
+
+message Header{
+  double stamp_sec = 1;
+  uint32 frame_num = 2;
+  float width = 3;
+  float height = 4;
+}
+
+
+message PointCloud {
+  Header header = 1;
+  repeated float points = 2;
+}
+
+message AllPointCloud {
+  repeated PointCloud pointcloud = 1; 
+}

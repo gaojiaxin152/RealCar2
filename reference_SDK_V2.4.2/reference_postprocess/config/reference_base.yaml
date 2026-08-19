@@ -1,0 +1,60 @@
+postprocess_config: !include ./reference_modules.yaml       # 各个子算法配置文件所在路径，通常不需要修改
+
+sensors_path: ./config/preprocess/                          # 数据标定文件所在路径，通常不需要修改
+
+logger:                                                     # 输出信息字段
+  log_level: INFO                                           # 输出信息的等级
+  save_level: ERROR                                         # 保存信息的等级
+
+road_type: 0                                                # 0 城市数据， 1 高速数据
+
+cpus: 1                                                     # 分配给算法的CPU个数，不能超出系统硬件限制
+
+min_track_list_length: 5                                    # 最短检测长度，短于该值的物体会被删除
+
+
+offlinecluster:                                             # 重聚类模块的聚类范围，单位m
+  range_flag: True                                          # True 使用配置的聚类范围，False 使用默认的聚类范围
+  range: [60,200]                                            # RANGE距离自车的距离，>=0
+  filter_range: [-3.5,3,-1.5,1.5]
+repair_false_negative: True                                 # repair_false_negative配置项，
+                                                            # True，使用点云过滤
+                                                            # False,不使用点云过滤
+obstacle_detection: 
+  point_filter: False
+
+
+lidar_tracking:
+  use_index: True 
+
+vision_detection:
+  save_picture: True       
+  
+cluster_hig_obj:                                            # cluster_hig_obj模块配置项                                            # 是否开启该功能，True开启功能，False关闭功能
+  obj_hig: 4.5                                              # 障碍物聚类的高度阈值
+  is_filter: False                                          # hig_obj是否进行背景过滤
+
+camera_info:
+  img_height: 1860
+  img_width: 2880
+camera_topic: /camera_fm_wide/image_color/compressed
+camera_yaml_file: ./config/preprocess/front_wide.yaml
+
+smooth_z: False                                              # 是否平滑目标的高度值
+keep_obj_static: False                                       # 是否保持静止目标位姿不变
+
+velocity_smooth_coeff: # 速度平滑系数，取值范围0-1，越大越平滑
+  x: 0.8
+  y: 0.8
+  z: 0.65
+acceleration_smooth_coeff: # 加速度平滑系数，取值范围0-1，越大越平滑
+  x: 0.92
+  y: 0.92
+  z: 0.92
+yaw_smooth_coeff: 0.6 # 偏航角速度平滑系数，取值范围0-1，越大越平滑
+
+debug:                                                      # debug 字段
+  mode: True                                                # 是否debug模式开启，仅供开发人员使用
+  binpath: "tmp/local_ori_lidar.bin"                        # debug 模式输入的数据文件
+  # binpath: "galaxy_18k_diagTrans_voxel01_ResPreluB1_20221123_110945.bin"
+  # binpath: "debug/OverlapRemove_GT.bin"

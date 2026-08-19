@@ -1,0 +1,15 @@
+range_ego: [3.78, 1.5, -3, -1.6]  #[xmax,ymax,xmin,ymin],用于过滤自车点云
+range_freespace: 15  #可行驶区域的最远范围
+filter_num: 3
+crop_delta_l: 0.2       #使用目标框抠点，将框外扩该值，单位：米
+f_filter: [4.2,0.8,3.5,-1.8] #[xmax,ymax,xmin,ymin],用于过滤前雷达异常点云
+
+# 客户接口
+is_save_to_pcd: False #< 保存为pcd
+is_save_voxel: True #< 保存为voxel,默认True,该文件为栅格评测的输入文件
+using_ruby: False
+sector_num: 180       #扇区数量
+h_thresh: 0.25           #高度阈值，主要用于主雷达，建议不低于bp_h_thresh
+bp_h_thresh: 0.2    #高度阈值，主要用于BP，建议不低于0.1
+voxel_size: 0.1
+pro_vel_thresh: 0.005        #对地速度阈值，用来过滤动态目标物

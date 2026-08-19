@@ -1,0 +1,65 @@
+general:
+  logger:
+    log_to_dir: "/home/sti/tmp" ## offline_log saved if this dir setting
+    log_mode: sync # sync or async
+    level: DEBUG  # TRACE, DEBUG, INFO, WARN, ERROR, default is INFO
+
+car_name: 003
+enable_color_map: true
+enable_intensity_map: false
+enable_perspective: true
+enable_mask: false
+
+enable_set_maprange: false
+
+enable_interpolation: true  #注意 -------- bp不推荐
+interpolation_grid_size: 0.05  # 和resolution一致效果好
+
+enable_front_camera: true #起码保证有一个相机是true
+enable_back_camera: false
+enable_multi_cam: true
+enable_middle_lidar: true  #是否使用middle lidar进行建图 ---> 小场景推荐只使用bp
+front_fov: 20.0  #m
+back_fov: 15.0
+left_fov: 15.0
+right_fov: 20.0
+
+img_height: 1860
+img_width: 2880
+
+interrupt_pose:
+  - 0
+  - 99999
+
+start_trajseg: 1
+
+intersection_pose_index:
+  - 1000
+
+# tl_x tl_y br_x br_y rangex rangey
+set_maprange:
+  - 0
+  - 0
+  - 500
+  - 500
+  - 500
+  - 500
+
+# 填写文件夹名称
+lidar_ruby_topic: middle   #基准数据，必须要存在!!!
+lidar_front_topic: front1  #改成不存在的folder名称会关掉该lidar
+lidar_left_topic: left1
+lidar_right_topic: right1
+lidar_back_topic: back1
+# 提取的图像文件夹名称
+cam_frontwide_topic: front_camera
+cam_left_topic: left_camera
+cam_right_topic: right_camera
+cam_back_topic: back_camera
+# --- --- --- --- --- --- --- --- --- #
+
+bev_im_rangex: 1000
+bev_im_rangey: 1000
+bev_im_resolution: 0.05
+enable_auto_interrupt_pose: true
+veh_distance_thresh: 500

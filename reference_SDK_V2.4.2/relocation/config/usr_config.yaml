@@ -1,0 +1,7 @@
+parser:
+  strategy: OfflineSplitMapModeParser    # MergeModeParser, SplitModeParser, OfflineSplitMapModeParser, OfflineSCParser
+  common:
+    mode: NONE # SAVE or PUB or ALL or NONE  , only valid in parser
+    get_data_step: true  # if true, get data by step is valid
+    sync_enable: false  # if true, lidars and cameras will sync output
+#    gt_path: "/home/sti/localData/ParserData/guangqi02/ground_parking/res_bag3"

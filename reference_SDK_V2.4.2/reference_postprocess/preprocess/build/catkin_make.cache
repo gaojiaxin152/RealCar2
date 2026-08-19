@@ -1,0 +1,2 @@
+reference_preprocessing/preprocessing
+-DCATKIN_DEVEL_PREFIX=/media/sti/work1/Ives.zhang/workspace/reference_driving_and_parking/modules/reference_postprocess/preprocess/devel -DCMAKE_INSTALL_PREFIX=/media/sti/work1/Ives.zhang/workspace/reference_driving_and_parking/modules/reference_postprocess/preprocess/install -G Unix Makefiles

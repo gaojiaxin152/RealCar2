@@ -1,0 +1,75 @@
+syntax = "proto3";
+
+package robosense.reference.drivers;
+
+import "common.proto";
+
+
+message ContiRadarObs {
+  robosense.reference.common.Header header = 1;
+  int32 track_id = 2;
+  int32 obstacle_id = 3;    // obstacle Id
+  // longitude distance to the radar; (+) = forward; unit = m
+  double longitude_dist = 4;
+  // lateral distance to the radar; (+) = left; unit = m
+  double lateral_dist = 5;
+  // longitude velocity to the radar; (+) = forward; unit = m/s
+  double longitude_vel = 6;
+  // lateral velocity to the radar; (+) = left; unit = m/s
+  double lateral_vel = 7;
+  // obstacle Radar Cross-Section; unit = dBsm
+  double rcs = 8;
+  // 0 = moving, 1 = stationary, 2 = oncoming, 3 = stationary candidate
+  // 4 = unknown, 5 = crossing stationary, 6 = crossing moving, 7 = stopped
+  int32 dynprop = 9;
+  // longitude distance standard deviation to the radar; (+) = forward; unit = m
+  double longitude_dist_rms = 10;
+  // lateral distance standard deviation to the radar; (+) = left; unit = m
+  double lateral_dist_rms = 11;
+  // longitude velocity standard deviation to the radar; (+) = forward; unit =
+  // m/s
+  double longitude_vel_rms = 12;
+  // lateral velocity standard deviation to the radar; (+) = left; unit = m/s
+  double lateral_vel_rms = 13;
+  // obstacle probability of existence
+  double probexist = 14;
+
+  // The following is only valid for the track object message
+  // 0 = deleted, 1 = new, 2 = measured, 3 = predicted, 4 = deleted for, 5 = new
+  // from merge
+  int32 meas_state = 15;
+  // longitude acceleration to the radar; (+) = forward; unit = m/s2
+  double longitude_accel = 16;
+  // lateral acceleration to the radar; (+) = left; unit = m/s2
+  double lateral_accel = 17;
+  // orientation angle to the radar; (+) = counterclockwise; unit = degree
+  double oritation_angle = 18;
+  // longitude acceleration standard deviation to the radar; (+) = forward; unit
+  // = m/s2
+  double longitude_accel_rms = 19;
+  // lateral acceleration standard deviation to the radar; (+) = left; unit =
+  // m/s2
+  double lateral_accel_rms = 20;
+  // orientation angle standard deviation to the radar; (+) = counterclockwise;
+  // unit = degree
+  double oritation_angle_rms = 21;
+  double length = 22;  // obstacle length; unit = m
+  double width = 23;   // obstacle width; unit = m
+  // 0: point; 1: car; 2: truck; 3: pedestrian; 4: motorcycle; 5: bicycle; 6:
+  // wide; 7: unknown
+  int32 obstacle_class = 24;
+  bool is_tracked = 25;  // 0 = track, 1 = cluster
+  float yaw = 26;
+  robosense.reference.common.Point3 direction = 27;
+
+}
+
+message ContiRadar {
+    robosense.reference.common.Header header = 1;
+    repeated ContiRadarObs contiobs = 2;
+    int32 index = 3; // 0 front, 1 back
+}
+
+message AllRadarInfos {
+  repeated ContiRadar conti_radars = 1;
+}

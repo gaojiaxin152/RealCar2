@@ -1,0 +1,6 @@
+max_task_num: 1
+search_interval: 2 # sec
+slam_task_dir: /home/sti/BEV_Mapping/task_pipeline/slam_task
+colormap_task_dir: /home/sti/BEV_Mapping/task_pipeline/color_map_task
+runtime_path: /home/sti/BEV_Mapping/faster_lio_sam_ws/slam/build/app
+slam_cfg_file: /home/sti/BEV_Mapping/faster_lio_sam_ws/slam/config/ruby.yaml

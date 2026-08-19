@@ -1,0 +1,29 @@
+lidar:
+  - parent_frame_id: /base_link
+    frame_id: /middle_lidar
+    device_type: RS32
+    x: 0
+    y: 0
+    z: 3.2
+    roll: -0.0124719758
+    pitch: 0.05010520830000003
+    yaw: 0.08726646499999985
+
+base:
+  frame_id: /base_link 
+
+camera:
+  parent_frame_id: /base_link
+  x: 0
+  y: 0
+  z: 2.
+  roll: 0
+  pitch: 0
+  yaw: 0
+  multi_image:
+    - frame_id: /front
+#    - frame_id: /back
+#    - frame_id: /left
+#    - frame_id: /right
+#
+

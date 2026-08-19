@@ -1,0 +1,9 @@
+debug: false
+model_path: "./config/ckpts/epoch_76.pth"
+config_path: "./config/config_6.py"
+sub_map_size: 800
+
+start_pose: 0       #pose开始索引
+end_pose: 99999     #pose结束索引   
+step_pose: 1        #局部结果pose采样步长
+local_map_range: [-80,80,-80,80] #单帧地图范围

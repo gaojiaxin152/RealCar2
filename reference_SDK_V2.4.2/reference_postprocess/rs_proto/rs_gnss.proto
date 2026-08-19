@@ -1,0 +1,21 @@
+syntax="proto3";
+import "common.proto";
+package robosense.sensor;
+
+message Gnss
+{ 
+    robosense.reference.common.Header header = 1;
+    uint32 status=5;
+    uint32 sat_cnt=7;// 
+    repeated double pos=8;
+    repeated double pos_cov=9;
+    repeated double orien=10;
+    repeated double linear_vel=12;
+}
+
+message Gnsses
+{
+    repeated Gnss gnsses=1;
+    uint32 type=2; //
+
+}

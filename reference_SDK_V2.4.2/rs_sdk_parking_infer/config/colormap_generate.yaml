@@ -1,0 +1,42 @@
+general:
+  logger:
+    log_to_dir: "/home/sti/tmp" ## offline_log saved if this dir setting
+    log_mode: sync # sync or async
+    level: DEBUG  # TRACE, DEBUG, INFO, WARN, ERROR, default is INFO
+
+map_path: /home/sti/map/result
+use_map: false    #这里在线要改成true --- 用于读取map的数据对当前数据进行评测
+veh_distance_thresh: 0.5  # 用于取关键帧，pose前进步长
+interrupt_pose:
+  - 1
+  - 99999
+
+file_sync:
+  enable_mask: false
+  # 填写Lidar文件夹名称
+  lidar_ruby_topic: middle   #基准数据，必须要存在!!!
+  lidar_front_topic: front
+  lidar_left_topic: left
+  lidar_right_topic: right
+  lidar_back_topic: back
+  # 提取的图像文件夹名称
+  cam_frontwide_topic: camera_fm_wide
+  cam_left_topic: camera_lm_fisheye
+  cam_right_topic: camera_rm_fisheye
+  cam_back_topic: camera_bm_fisheye
+
+corner_snap:
+  enable_corner_snap: true #!!!!是否启用corner snap相关功能 ----- 决定是否读取bev图等信息
+  enable_visual: false
+  enable_update_node: false
+  init_radius: 1.0 #ROI大小 --- m
+  judge_distance: 5  # 调整车位点的距离阈值
+  line_reject_ratio: 0.5  # 用于直线颜色阈值判断
+  line_color_dist: 20  # 用于直线颜色阈值判断
+  remove_noise_threshold: 0.15  # 用于去小团噪声
+  curvature_threshold: 300 # 用于去掉非直线噪声
+  move_dist: 50 # 向内侧移动角点的pixel距离
+  global_dist: 0.1 # 直线均值点从uv反投影到bev再到全局坐标系下的点与实际的约束直线的距离阈值
+
+ai_detection:
+  enable_ai: true

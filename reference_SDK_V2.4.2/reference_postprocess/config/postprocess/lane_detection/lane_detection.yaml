@@ -1,0 +1,48 @@
+
+
+# module on off
+step:
+  # 预处理模块1
+  # - False
+  - True
+
+  # 预处理模块2
+  # - False
+  - True
+
+  # 单帧多假设模块
+  # - False
+  - True
+  
+  # 多帧匹配模块
+  # - False
+  - True
+
+  # 拟合优化模块
+  # - False
+  - True
+
+  # 像素投影模块(仅由研发人员修改)
+  - False
+  # - True
+
+  # 评测模块(仅由研发人员修改)
+  - False
+  # - True
+
+
+# 开发参数
+fit_mode: 1      #< 拟合模式, ==1: self define dividingPoint; ==2: solve dividingPoint
+fit_range_n: 10  #< 单帧后方拟合范围
+fit_range_p: 110 #< 单帧前方拟合范围
+fit_pcov_th: 0.5 #< 拟合误差阈值(车道线)
+# 单段拟合额外参数(1.采样点范围以及拟合范围都为设置参数 2.没有弯道自适应 3.只有单段三次拟合方程)
+fit_single_again: False      #< 是否单段方程拟合, ==True: 是； ==False: 否
+fit_single_range_n: 0  #< 单帧后方拟合范围
+fit_single_range_p: 40 #< 单帧前方拟合范围
+fit_single_pcov_th: 0.5 #< 拟合误差阈值(车道线)
+# 客户接口
+is_fit_road_edge: True     #< 路沿拟合开关
+is_fit_in_client_ts: False #< 客户自定义时间戳(详细使用方式请参考文档)
+is_save_global_lane: False #< 保存全局lane点
+is_sampling_lane: True     #< 保存结果采样点

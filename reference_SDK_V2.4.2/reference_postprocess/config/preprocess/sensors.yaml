@@ -1,0 +1,133 @@
+# sensor config
+gps:
+  topic: /navsat/fix
+  calibration:
+    x: 1.2
+    y: 0
+    z: 0
+    roll: 0
+    pitch: 0
+    yaw: 0
+imu:
+  # topic: /imu
+  topic: /imu/data
+rtk_odom: 
+  topic: /navsat/fix/odom
+  # topic: /navsat/odom
+# car_speed: 
+#   topic: /speed
+lidar:
+  # - lidar_config:
+  #     is_base: true
+  #     packet_topic: /rslidar_packets
+  #     difop_packet_topic: /rslidar_packets_difop
+  #     calibration:
+  #       x: 0
+  #       y: 0
+  #       z: 1.917
+  #       roll: -0.004379534043294946
+  #       pitch: 0.00530893020583108
+  #       yaw: 0.005
+  #     # calibration:
+  #     #   x: 0
+  #     #   y: 0
+  #     #   z: 2.025
+  #     #   roll: 0
+  #     #   pitch: 0
+  #     #   yaw: 0
+  - lidar_config:
+      is_base: true
+      packet_topic: /left/rslidar_packets
+      difop_packet_topic: /left/rslidar_packets_difop
+      calibration:
+        x: 0
+        y: 0
+        z: 1.74975
+        # roll: 0.024807832
+        roll: 0
+        pitch: 0
+        yaw: 1.570796326
+        # yaw: 0
+
+  # - lidar_config:
+  #     merge: 0
+  #     packet_topic: /right/rslidar_packets
+  #     difop_packet_topic: /right/rslidar_packets_difop
+  #     calibration:
+  #       x: 0
+  #       y: -0.4
+  #       z: 1.74975
+  #       # roll: -0.015490905
+  #       roll: 0
+  #       pitch: 0
+  #       # yaw: -1.562596326
+  #       yaw: -1.574596326
+
+
+radar:
+  base_radar_config:
+    file_name: "ori_radar.bin"
+    radars:
+      - radar_config:
+          topic: /miliwave_base
+          # calibration:
+          #   x: -1.79
+          #   y: -0.1
+          #   yaw: 0.007
+          calibration:
+            x: 1.79
+            y: -0.1
+            yaw: -0.007
+      # - radar_config:
+      #     topic: /back_miliwave_base
+      #     calibration:
+      #       x: -3.300000
+      #       y: -0.200000
+      #       yaw: 0.000000
+  # client_radar_config:
+  #   - client_radar:
+  #       file_name: "FTS_ori_radar.bin"
+  #       radars:
+  #         - radar_config:
+  #             topic: /FTS_miliwave_base
+  #             calibration:
+  #               x: 0
+  #               y: 0
+  #               yaw: 0
+  #   - client_radar:
+  #       file_name: "FTM_ori_radar.bin"
+  #       radars:
+  #         - radar_config:
+  #             topic: /FTM_miliwave_base
+  #             calibration:
+  #               x: 0
+  #               y: 0
+  #               yaw: 0
+          
+camera: 
+  - camera_config:
+      topic: /usb_cam/image_raw0/compressed
+      dir_name: "left"
+  - camera_config:
+      topic: /usb_cam/image_raw1/compressed
+      dir_name: "right"
+  # - camera_config:
+  #     topic: /usb_cam/image_raw2/compressed
+  #     dir_name: "front"
+  # - camera_config:
+  #     topic: /usb_cam/image_raw3/compressed
+  #     dir_name: "back"
+
+use_rtk_mapping: false
+
+filter_obj_add_offset_x: 2.0
+filter_obj_add_offset_y: 1.0
+filter_obj_add_offset_z: 1.0
+
+# perception tf
+x: 0
+y: 0
+z: 0
+roll: 0
+pitch: 0
+yaw: 0

@@ -1,0 +1,111 @@
+common: # common args before invoke the perception algorithm core
+#   perception_mode: 0 # 0: perception with points only, 1: perception with points and pose (from localizaiton or odometry module), 2: for V2R
+  with_debug_info: false # enable debug info output or not
+#   perception_frame_id: rs_perception # setting perception info frame_id
+#   stick_height: 0 ## !!!Notes: Only use for V2R!
+
+# algorithm: # true perception algorithm args
+#   ## robosense perception sdk user configure
+#   ## !!!Notes:
+#   ## all of the "range" parameters are set based on lidar coordinate (lidar itself is origin, right-hand, not vehicle, be carefull)
+#   ##========================common config===========================
+common_config:
+  device_id: 0
+  ##========================preprocessing config===========================
+  #preprocessing_config:
+  ##========================deeplearning detection config===========================
+deep_detection_config:
+  enable: true
+  mode: 2 #cnn_detection output mode,0:output object use calculate box,1:the box use cnn_detection to estimate a direction,2:the box use cnn_detection to estimate a box
+  detect_range: # main detection range, should set smaller if with low computing power such as nvidia edge devices like tx2 or xavier
+    xmin: -90
+    xmax: 90
+    ymin: -60
+    ymax: 60
+    zmin: -3
+    zmax: 7
+  unit_size: 0.2 # 0.1875 # be care! this should not be changed if keep deeplearning model unchanged.
+  obstacle_confidence_thd: 0.5
+  object_confidence_thd: 0.1
+  regress_height_thd: 0.5
+  density_base: 1.0
+  enable_intensity_normalize: false
+  enable_fp_16: false # should be set true when use with nvidia edge devices like tx2 or xavier
+  max_workspace: 30
+  min_pts_num: 3
+  ground_height_thd: 1.6
+  ground_h_error_thd: 0.2
+  overlap_thd: 0.5
+##========================second stage detection refine config===========================
+detection_config: # complementary detection range, to make sure no objects are missed
+  enable: false
+  detect_range:
+    xmin: -100
+    xmax: 100
+    ymin: -100
+    ymax: 100
+    zmin: -3
+    zmax: 2
+  enable_geo_filter: false
+  obj_limit:
+    obj_max_height: 5.0
+    obj_size_height: 4.0
+    obj_size_length: 3.0
+    obj_size_width: 2.0
+    obj_length_width_ratio: 5.0
+    obj_max_area: 5.0
+  min_pts_num: 3
+  #========================freespace detection config===========================
+freespace_detection_config: # freespace detection
+  enable: false
+  vertical_range:
+    min: -1
+    max: 1.
+  horizontal_angle:
+    min: -60
+    max: 60
+  sector_num: 120
+  free_width_thre: 1.5
+  ignore_range: # if points located within the 'ignore_ange', they will be moved out
+      xmin: -6. # (background of the vehicle)
+      xmax: 6. # (foreground of the vehicle)
+      ymin: -4. # (right side of the vehicle)
+      ymax: 4. # (left side of the vehicle)
+  max_range: 80.
+  enable_filter: true
+  filter_range: # freespace detect range
+      xmin: -10
+      xmax: 80
+      ymin: -10
+      ymax: 10
+  filter_unit_size: 0.25
+  filter_min_pts_thre: 3 #filter obstacles pts nums less than min_pts
+  filter_min_delta_height_thre: 0.2 #filter obstacles delta height less than min_delta_height
+##========================tracking config===========================
+tracking_config:
+  enable: false
+  enable_track_optimize: false # can be set true when global pose is obtained, in order to promote the box direciton
+  enable_adaptive_filter_gain: false
+  enable_check_filter_state: false
+  enable_weighted_direction_filter: false # !!!
+  enable_direction_cue_to_filter: false # !!! be care, should with global pose estimation or static
+  enable_adaptive_measure_noise_estimate: false # !!!
+  enable_history_improve_filter: true
+  enable_check_static_obj: false
+  predict_time: 0.5
+  history_num: 10
+  eva_seq_size: 10
+  basic_velocity_noise: 0.4
+  match_distance_max: 5 # double lidar 1.5
+##========================postprocessing config===========================
+postprocess_config: #
+  enable: true
+  enable_roi: false
+  enable_ignore_range: true
+  ignore_range: # if object located within the 'ignore_ange', they will be moved out
+      xmin: -3 # (background of the vehicle)
+      xmax: 3 # (foreground of the vehicle)
+      ymin: -1 # (right side of the vehicle)
+      ymax: 1 # (left side of the vehicle)
+      zmin: -3 # (lower side of the vehicle)
+      zmax: 3 # (upper side of the vehicle)

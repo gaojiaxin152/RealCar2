@@ -1,0 +1,124 @@
+common:
+  dataset: "nclt"
+  lid_topic: "middle"
+  imu_topic: "/rs/imu"
+  odom_topic: "/rs/odom"
+  # prior_map_folder_path: "/home/sti/4T/zane/relocation/GAC-01-031/2023-03-08/002/prior/"
+  # prior_map_folder_path: "/home/sti/2T/relocation/"
+  # prior_ground_save_path: "/home/sti/tmp/ground/"
+  time_sync_en: false         # ONLY turn on when external time synchronization is really not possible
+
+#lidar2vehicle:
+#  x: 0.
+#  y: 0.
+#  z: 0.
+#  roll: 0.
+#  pitch: 0.
+#  yaw: 0.
+#
+#lidar2world_map:
+#  x: 0.
+#  y: 0.
+#  z: 0.
+#  roll: 0.
+#  pitch: 0.
+#  yaw: 0.
+
+preprocess:
+  lidar_type: 2                # 1 for Livox serials LiDAR, 2 for Velodyne LiDAR, 3 for ouster LiDAR,
+  scan_line: 128
+  blind: 3
+  time_scale: 1000             # 兼容不同数据集的时间单位，仅对Velodyne LiDAR(lidar_type=2)生效
+  point_filter_num: 2          # lidar初步处理保留的点数, 注意parser读取pcd文件的时候也进行了过滤
+
+mapping:
+  acc_cov: 0.5  #0.5
+  gyr_cov: 0.0001
+  b_acc_cov: 0.0000001
+  b_gyr_cov: 0.000000001
+  can_cov: 0.005
+
+  fov_degree: 360
+  det_range: 200.0
+  extrinsic_est_en: true      # true: enable the online estimation of IMU-LiDAR extrinsic
+  extrinsic_T: [ 0, 0, 0 ]
+  extrinsic_R: [ 1, 0, 0,
+                 0, 1, 0,
+                 0, 0, 1 ]
+
+publish:
+  path_publish_en: true
+  scan_publish_en: true       # false: close all the point cloud output
+  scan_effect_pub_en: true    # true: publish the pointscloud of effect point
+  dense_publish_en: false      # false: low down the points number in a global-frame point clouds scan.
+  scan_bodyframe_pub_en: true  # true: output the point cloud scans in IMU-body-frame
+
+path_save_en: false                 # 保存轨迹，用于精度计算和比较
+
+pcd_save:
+  pcd_save_en: false
+  interval: -1                 # how many LiDAR frames saved in each pcd file;
+  # -1 : all frames will be saved in ONE pcd file, may lead to memory crash when having too much frames.
+
+feature_extract_enable: false
+downsamp_filter_num: 5    #初步process后又进行一次降采样
+max_iteration: 15
+filter_size_surf: 0.3
+filter_size_map: 0.3
+cube_side_length: 1000
+
+ivox_grid_resolution: 0.3        # default=0.2
+ivox_nearby_type: 18             # 6, 18, 26
+esti_plane_threshold: 0.1        # default=0.1
+
+ivox_map:
+  traj_end_expand_frames: 50
+  not_moving_distance_thresh: 0.3
+  submap_range_thresh: 200.0
+  fgicp_correspondence_distance: 3.0
+  fgicp_fitness_score_thresh: 0.179
+  map_interval: 2
+loop_closure:
+  icp_max_correspondence_distance: 30.0
+  icp_max_iterations: 100
+  icp_fitness_score_thresh: 0.3
+  # icp_transformation_epsilon: 1e-8
+  kdtree_search_radius: 20.0
+  loop_z_diff_thresh: 3.0
+  loop_history_search_num: 25
+  loop_history_search_radius: 30
+  icp_distance_vector_size: 3
+  delta_distance_thresh: 0.5
+
+# TODO: remove unrequired parameters
+back_end:
+  # RTK Settings
+  rtk:
+    # Extrinsics (lidar pose in RTK frame)
+    enable: false
+    calib: [0,0,0] # x,y,z(m)
+    fix_topic: /rs/gps
+    odom_topic: /rs/odom
+    valid_rtk_status: [75, 74]
+    rtk_xy_cov: [0.05, 0.1] # rtk_xy_cov[i] is the xy position covariance of valid_rtk_status[i]
+    rtk_z_cov: [0.5, 0.5] # rtk_z_cov[i] is the z position covariance of valid_rtk_status[i]
+
+    rtk_visualize: true
+    rtk_fusion_time_interval: 0.0  # sec
+    rtk_init_deny_range: 5 #
+    use_altitude: false
+    default_z_cov: 0.1 # z_noise when fusing without altitude
+    use_xy: false
+    default_xy_cov: 0.1 # xy_noise when fusing without rtk xy 
+    rtk_min_dist_interval: 10 # meters, min distance between adjacent rtk constraints
+    rtk_lidar_max_time_diff: 0.02 # maximum lidar and rtk msg time difference (sec)
+    valid_rtk_path_thresh: 10
+    valid_rtk_path_cnt: 1
+  
+  map_visualize:
+    enable: false
+    topic: /backend/map 
+    update_interval: 1 # sec
+    pose_desity: 1.0 # m
+    map_leaf_size: 1.0 # m
+

@@ -1,0 +1,90 @@
+# 换了支持相机硬件触发的128线，纵目合作安排的调整，即930号开始的数据使用
+
+lidar_type: "RBB" # RS32 单个32。 RS128 单个128。 DoubleRS32 双32。 RBB 128+双BP
+
+# gps:
+#   topic: /navsat/fix
+
+# imu:
+#   topic: /imu/data
+
+# rtk_odom: 
+#   # topic: /navsat/fix/odom
+#   topic: /navsat/odom
+
+lidar:
+  - lidar_config:
+      is_base: true
+      model: "RS128"
+      # model: "RSBPEARL"
+      # model: "RS32"
+      frame_id: "/middle_lidar"
+      packet_topic: /rslidar_packets
+      difop_packet_topic: /rslidar_packets_difop
+      calibration:
+        x: 0
+        y: 0
+        z: 2.0
+        roll: 0
+        pitch: 0
+        yaw: -1.57
+  - lidar_config:
+      model: "RSBP"
+      frame_id: "/left_lidar"
+      # model: "RSBPEARL"
+      # model: "RS32"
+      packet_topic: /bp_left/rslidar_packets
+      difop_packet_topic: /bp_left/rslidar_packets_difop
+      calibration:
+        x: -0.03
+        y: 0.615
+        z: 2
+        roll: -1.57079637
+        pitch: 0
+        yaw: -0.01535889784
+  - lidar_config:
+      model: "RSBP"
+      # model: "RSBPEARL"
+      # model: "RS32"
+      frame_id: "/right_lidar"
+      packet_topic: /bp_right/rslidar_packets
+      difop_packet_topic: /bp_right/rslidar_packets_difop
+      calibration:
+        x: 0.05500000000000006
+        y: -0.5950000000000001
+        z: 2
+        roll: 1.57079637
+        pitch: 0
+        yaw: 0
+
+radar:
+  base_radar_config:
+    file_name: "ori_radar.bin"
+    # radars:
+    #   - radar_config:
+    #       topic: /miliwave_base
+    #       calibration:
+    #         x: 1.79
+    #         y: -0.1
+    #         yaw: -0.007
+          
+
+use_rtk_mapping: false
+
+
+preprocess:
+  file: 
+    remove_historical_file: true
+    save_radar_proto_bin: true # radar检测结果
+    save_local_lidar_proto_bin: true # 局部坐标系感知结果
+    save_global_lidar_proto_bin: true # 全局坐标系感知结果
+  
+  run:  
+    sensor_parser:
+      run: true
+    mapping:
+      run: true
+    perception:
+      run: true
+    global_transform:
+      run: true

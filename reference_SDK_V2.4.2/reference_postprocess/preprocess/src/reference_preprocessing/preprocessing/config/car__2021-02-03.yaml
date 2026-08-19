@@ -1,0 +1,61 @@
+lidar_type: "RBB" # RS32 单个32。 RS128 单个128。 DoubleRS32 双32。 RBB 128+双BP
+
+gps:
+  topic: /rs/gps
+  calibration:
+    x: 0
+    y: -1.4
+    z: 0
+    roll: 0
+    pitch: 0
+    yaw: 0
+
+imu:
+  topic: /rs/imu
+
+rtk_odom: 
+  topic: /rs/odom
+
+
+lidar:
+  - lidar_config:
+      is_base: true
+      model: "RS128"
+      # model: "RSBPEARL"
+      # model: "RS32"
+      packet_topic: /middle/rslidar_packets
+      difop_packet_topic: /middle/rslidar_packets_difop
+      calibration:
+        x: 0
+        y: 0
+        z: 1.679219
+        roll: -0.03844786183761318
+        pitch: 0.014877524740972552
+        yaw: -1.6103537267948966    
+
+
+radar:
+  base_radar_config:
+    file_name: "ori_radar.bin"
+
+
+use_rtk_mapping: false
+
+
+preprocess:
+  file: 
+    remove_historical_file: true
+    save_pointcloud_proto_bin: false # 点云proto bin文件
+    save_radar_proto_bin: true # radar检测结果
+    save_local_lidar_proto_bin: true # 局部坐标系感知结果
+    save_global_lidar_proto_bin: true # 全局坐标系感知结果
+  
+  run:  
+    sensor_parser:
+      run: true
+    mapping:
+      run: true
+    perception:
+      run: true
+    global_transform:
+      run: true

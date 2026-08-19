@@ -1,0 +1,17 @@
+#!!!!! DON'T EDIT THIS FILE!!!!!#
+
+car_score: 0.2
+cyclist_score: 0.25
+pedestrian_score: 0.3
+point_cloud_offset: -15
+point_cloud_rotate: 45
+strategy: GalaxyLidarNN
+truck_score: 0.15
+voxel_x: 0.1
+voxel_y: 0.1
+xmax: 96
+xmin: -96
+ymax: 96
+ymin: -96
+zmax: 5
+zmin: -3

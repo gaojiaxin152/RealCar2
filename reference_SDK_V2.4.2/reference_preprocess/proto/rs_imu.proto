@@ -1,0 +1,18 @@
+syntax="proto3";
+package robosense.sensor;
+import "proto/common.proto";
+
+message Imu
+{ 
+    robosense.reference.common.Header header = 1;
+    repeated double orien=5;
+    repeated double linear_vel=7;
+    repeated double acc=8;
+    repeated double angular_vel=9;
+}
+
+message Imus
+{
+    repeated Imu imus=1;
+    uint32 type=2;
+}

@@ -1,0 +1,169 @@
+syntax = "proto3";
+
+package robosense.reference;
+import "common.proto";
+import "localization.proto";
+
+enum CameraType{
+  camera_CAR = 0;
+  camera_BUS = 1;
+  camera_TRUCK = 2;
+  camera_CONSTRN_VEH = 3;
+  camera_CYCLIST = 4;
+  camera_TRI_CYCLE = 5;
+  camera_PEDESTRAION = 6;
+  camera_BARROW = 7;
+  camera_ANIMAL = 8;
+  camera_TRAFFIC_CONE = 9;
+  camera_WARN_TRIANGLE = 10;
+  camera_TRUCKHEAD = 11;
+  camera_TRAFFICLIGHT = 12;
+  camera_ERROR = 255;
+};
+
+message Perceptron {
+  robosense.reference.common.Header header = 1;
+  int32 id = 2;  // obstacle detection ID, only valid for one frame, i.e., will be reinit every frame.
+  robosense.reference.common.Point3 center = 3;  // obstacle geometry center position in global coordinate in meters.
+  float length = 5;  // obstacle length in meters, is always >= "width".
+  float width = 6;  // obstacle width in meters.
+  float height = 7;  // obstacle height in meters.
+  robosense.reference.common.Point3 direction = 8; // obstacle normalized direction in global coordinate; when without tracking, it parallel to the length edge direction.
+  bool is_tracked = 10; // obstacle tracking state: tracked succeed or not, if not, the tracking information is not reliable.
+  int32 track_id = 11;  // obstacle tracking ID, valid accross frame sequence all the time.
+  robosense.reference.common.Point3 velocity = 12; // obstacle velocity in global coordinate with unit m/s.
+  robosense.reference.common.Point3 acceleration = 13; // obstacle acceleration in global coordinate with unit m/s^2.
+  float angular_velocity = 14; // angular velocity with radian in global coordinate with unit rad/s.
+
+  enum Type {
+      UNKNOWN = 0; // unclassified or can not classified obstacles
+      PEDESTRIAN = 1; // single separated pedestrian, unseparated group of persons are not included.
+      BICYCLE = 2;  // people riding bike or motor bike
+      CAR = 3; // small personal vehicle, like car, suv or small van
+      TRUCK_BUS = 4;  // truck or bus or other cargo carrier.
+      BUS = 5;
+      TRUCK = 6;
+      CONSTRN_VEH = 7;
+      TRI_CYCLE = 8;
+      BARROW = 9;
+      ANIMAL = 10;
+      TRAFFIC_CONE = 11;
+      WARN_TRIANGLE = 12;
+      TRUCKHEAD = 13;
+      TRAFFICLIGHT = 14;
+      ROADSIGN = 15;
+    };
+
+  Type type = 21; // obstacle type from classification module: 0 is unknow, 1 is pedestrian, 2 is bicycle, 3 is small vehicle and 4 is big vehicle.
+  int32 road_id = 26; //-2 -1 0 1 2
+  int32 lane_id = 27;
+  bool is_radar_matching = 29;
+  robosense.reference.common.Point3 radar_velocity = 30;
+  int32 source_type = 31;
+  string reserve_info = 32;
+  float reserve_score = 33;
+  int32 reserve_type = 34;
+  float yaw = 35;
+  robosense.reference.common.Point3 anchor = 36;
+  float type_confidence = 37;
+  repeated robosense.reference.common.Point3 polygon = 38;
+  string lidar_name = 39;
+
+  CameraType camera_type = 40;
+
+  }
+
+message Roadsign {
+  robosense.reference.common.Header header = 1;
+  int32 id = 2;
+  robosense.reference.common.Point3 center = 3;
+  float length = 4;
+  float width = 5;
+  float height = 6;
+  robosense.reference.common.Point3 direction = 7;
+  int32 track_id = 8;
+  enum Type {
+      UNKNOWN = 0;
+      INDICATOR = 1;
+      WARNING_SIGN = 2;
+      PROHIBITION_SIGN = 3;
+    };
+  Type type = 9;
+  string lidar_name = 10;
+  int32 speed = 11;
+}
+message Trafficlight {
+  robosense.reference.common.Header header = 1;
+  int32 id = 2;
+  robosense.reference.common.Point3 center = 3;
+  float length = 4;
+  float width = 5;
+  float height = 6;
+  robosense.reference.common.Point3 direction = 7;
+  int32 track_id = 8;
+  enum Shape {
+      CIRCLE_LIGHT = 0;
+      UP_ARROW = 1;
+      DOWN_ARROW = 2;
+      LEFT_ARROW = 3;
+      RIGHT_ARROW = 4;
+      U_TURN = 5;
+      COUNTDOWN = 6;
+      X_NO_ENTRY = 7;
+      PEDESTRIAN_LIGHT = 8;
+      TEXT_LIGHT = 9;
+      UNKNOWN = 10;
+    };
+  Shape shape = 9;
+  enum Color {
+      BLACK = 0;
+      RED = 1;
+      YELLOW = 2;
+      GREEN = 3;
+    };
+  Color color = 10;
+  int32 number = 11;
+  bool is_mainlight = 12;
+  string lidar_name = 13;
+}
+message ImagePerceptron {
+  robosense.reference.common.Header header = 1;
+  int32 id = 2;
+  robosense.reference.common.Point3 leftop_corner = 3;
+  robosense.reference.common.Point3 center = 13;
+  float length = 4;
+  float width = 5;
+  float height = 6;
+  int32 track_id = 7;
+  float type_confidence = 8;
+  enum Type {
+      PEDESTRIAN = 0;
+      BICYCLE = 1;
+      CAR = 2;
+      TRUCK = 3;
+      MOTOR = 4;
+  };
+  Type type = 9;
+  float distance = 10;
+  float pix_width = 11;
+  float pix_height = 12;
+}
+message PerceptronSet {
+  robosense.reference.common.Header header = 1;
+  robosense.reference.localization.Pose pose = 2;
+  robosense.reference.localization.Twist twist = 3;
+  repeated Perceptron perceptron = 4;  // Array of percepted obstacles
+  string lidar_name = 5;
+  repeated Roadsign roadsign = 6;
+  repeated Trafficlight trafficlight = 7;
+  repeated ImagePerceptron image_perceptron = 8;
+}
+
+
+message AllPerceptronSets {
+  string frame_id = 1;
+  repeated PerceptronSet percept_set = 2;
+  string module_name = 3; 
+  string ref_version = 4; 
+  string lidar_name = 5;
+}

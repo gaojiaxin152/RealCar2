@@ -1,0 +1,12 @@
+main_input_cloud_topic: /left/rslidar_points
+#main_input_cloud_topic: /middle/rslidar_points
+#left_input_cloud_topic: /left/rslidar_points
+#right_input_cloud_topic: /right/rslidar_points
+##
+#main_input_cloud_topic: /ruby/rslidar_points
+# left_input_cloud_topic: /left_BPerl/rslidar_points
+# right_input_cloud_topic: /right_BPerl/rslidar_points
+font_image_topic: /usb_cam/image_raw3/compressed
+back_image_topic: /usb_cam/image_raw1/compressed
+left_image_topic: /usb_cam/image_raw2/compressed
+right_image_topic: /usb_cam/image_raw0/compressed

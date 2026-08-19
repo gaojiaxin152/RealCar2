@@ -1,0 +1,14 @@
+#* General config *#
+general:
+  logger:
+    log_to_dir: "/home/sti/test" ## offline_log saved if this dir setting
+    log_mode: sync # sync or async
+    level: INFO  # TRACE, DEBUG, INFO, WARN, ERROR, default is INFO
+
+# ==================== data config ==================== #
+merge_pcd_path: /media/sti/work/Ives.zhang/sdk_test/test_sdk/bag2/result/local_pcdbin
+traj_alignment_path: /media/sti/work/Ives.zhang/sdk_test/test_sdk/bag2/result/local_pcdbin/pose.txt
+set_root_path: /media/sti/work/Ives.zhang/sdk_test/test_sdk/bag2/result
+use_bp: false
+lidar_seq_nn:
+  include: lidar_seq_nn.yaml

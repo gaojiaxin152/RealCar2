@@ -1,0 +1,9 @@
+classes= 232
+train  = /home/pjreddie/data/coco/trainvalno5k.txt
+valid  = coco_testdev
+#valid = data/coco_val_5k.list
+#names = ./tt100k.names
+names = preprocess/src/roadsign/tt100k.names
+backup = /home/pjreddie/backup/
+eval=coco
+

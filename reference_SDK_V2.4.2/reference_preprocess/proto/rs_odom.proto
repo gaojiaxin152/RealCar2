@@ -1,0 +1,17 @@
+syntax="proto3";
+package robosense.sensor;
+import "proto/common.proto";
+
+message Odom
+{ 
+    robosense.reference.common.Header header = 1;
+    repeated double pos=2;
+    repeated double orien=5;
+    repeated double linear_vel=12;
+}
+
+message Odoms
+{
+    repeated Odom odoms=1;
+    uint32 type=2; //数据来源 RTK型号or车辆型号
+}

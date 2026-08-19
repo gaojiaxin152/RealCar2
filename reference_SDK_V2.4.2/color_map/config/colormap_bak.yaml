@@ -1,0 +1,65 @@
+general:
+  logger:
+    log_to_dir: "/home/sti/tmp" ## offline_log saved if this dir setting
+    log_mode: sync # sync or async
+    level: DEBUG  # TRACE, DEBUG, INFO, WARN, ERROR, default is INFO
+
+car_name: 003
+raw_pointscloud: true
+compensation_dt: 0.025
+enable_color_map: true
+enable_intensity_map: false
+enable_perspective: true
+enable_mask: false
+enable_interpolation: false  #注意1
+enable_search_intersection: false
+enable_trafficlight: false
+enable_set_maprange: false
+interpolation_grid_size: 0.03
+enable_middle_lidar: false  #是否使用middle lidar进行建图 ---> 小场景推荐只使用bp
+enable_front_camera: true    #起码保证有一个相机是true
+enable_back_camera: true
+enable_multi_cam: true
+front_fov: 13  #m
+back_fov: 13
+left_fov: 13.0
+right_fov: 13.0
+
+img_height: 1860
+img_width: 2880
+
+interrupt_pose:
+  - 1
+  - 99999
+start_trajseg: 1
+
+intersection_pose_index:
+  - 1000
+
+# tl_x tl_y br_x br_y rangex rangey
+set_maprange:
+  - 0
+  - 0
+  - 500
+  - 500
+  - 500
+  - 500
+
+# 填写文件夹名称
+lidar_ruby_topic: middle   #基准数据，必须要存在!!!
+lidar_front_topic: front
+lidar_left_topic: left
+lidar_right_topic: right
+lidar_back_topic: back
+# 提取的图像文件夹名称
+cam_frontwide_topic: camera_fm_wide
+cam_left_topic: camera_lm_fisheye
+cam_right_topic: camera_rm_fisheye
+cam_back_topic: camera_bm_fisheye
+# --- --- --- --- --- --- --- --- --- #
+
+bev_im_rangex: 1000
+bev_im_rangey: 1000
+bev_im_resolution: 0.03
+enable_auto_interrupt_pose: false
+veh_distance_thresh: 500

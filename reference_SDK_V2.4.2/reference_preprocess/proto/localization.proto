@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package robosense.reference.localization;
+import "proto/common.proto";
+message Pose{
+    robosense.reference.common.Point3 pos = 1;
+    robosense.reference.common.Point3 angle = 2;
+  }
+  
+  message Twist{
+    robosense.reference.common.Point3 linear = 1;
+    robosense.reference.common.Point3 angular = 2;
+  }

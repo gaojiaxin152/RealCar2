@@ -1,0 +1,6 @@
+评测流程
+1.三份代码都需要用到配置文件(不同标定使用不用的配置文件)，并且是同一份配置文件
+2.使用gps_roi_label_tool将打标好的roi.csv转换成.dat文件,之后需要将.dat文件放置在evalution_ict/config/area_config下
+3.使用xyz2gps将真值result结果转换成经纬度csv作为评测真值的输入文件
+4.使用evaluation_ict进行评测后生成KPI报表
+5.每个工具的具体使用方法请查看/README.md

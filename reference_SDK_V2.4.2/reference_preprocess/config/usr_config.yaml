@@ -1,0 +1,8 @@
+test_sort: false
+sleep_time: 0
+detect_range_rsp128_xmax: 140.0
+detect_range_rsp128_ymax: 50.0
+detect_range_rs128_xmax: 100.0
+detect_range_rs128_ymax: 50.0
+skip_index: [0,1,2,3,4]
+only_save_motion: false

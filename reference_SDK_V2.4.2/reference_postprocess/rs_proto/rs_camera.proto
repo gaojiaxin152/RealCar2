@@ -1,0 +1,56 @@
+syntax="proto3";
+package robosense.sensor;
+import "common.proto";
+
+message Point2I {
+  int32 x = 1;
+  int32 y = 2;
+}
+  message CameraCorners {
+    repeated Point2I corner_points = 1;
+  }
+message CameraObj {
+    robosense.reference.common.Header header = 1;
+    int32 id = 2;  // obstacle detection ID, only valid for one frame, i.e., will be reinit every frame.
+    robosense.reference.common.Point3 center = 3;  
+    robosense.reference.common.Point3 size = 4;  
+    robosense.reference.common.Point3 direction = 5;  
+    repeated float obj_2d_box = 6; // xmin, ymin, xmax, ymax
+
+    enum Type {
+        CAR = 0;
+        VAN = 1;
+        BUS = 2;
+        TRUCK = 3;
+        BICYCLE = 4;
+        TRICYCLE = 5;
+        PEDESTRIAN = 6;
+        TRAFFICCONE = 7;
+        UNKNOWN_MOVABLE = 8;
+        UNKNOWN_UNMOVABLE = 9;
+        MAX_OBJECT_TYPE = 10;
+      };
+  
+    Type type = 21; // obstacle type from classification module: 0 is unknow, 1 is pedestrian, 2 is bicycle, 3 is small vehicle and 4 is big vehicle.
+    uint32 camera_idx = 22; // 0 front, 1 back, 2 left, 3 right
+    float confidence = 23; //
+  }
+  message CameraObjs {
+    robosense.reference.common.Header header = 1;
+    uint32 camera_idx = 2; // 0 front, 1 back, 2 left, 3 right
+    repeated CameraObj camera_obj = 4;  // Array of percepted obstacles
+    repeated CameraCorners corners = 23;
+
+  }
+  message CameraObjSet {
+    robosense.reference.common.Header header = 1;
+    repeated CameraObjs camera_objs = 4;  // Array of percepted obstacles
+  }
+  
+  
+  message CameraObjAllSet {
+    string frame_id = 1;
+    repeated CameraObjSet camera_set = 2;
+    string module_name = 3; 
+    string ref_version = 4; 
+  }
